@@ -238,6 +238,23 @@
     "total_enrollment": 6
   },
   {
+    "crn": "5289",
+    "course": "COMP 3101",
+    "section": "1",
+    "title": "User Experience Design Methods",
+    "course_type": "Lecture",
+    "meeting_dates": "04-JAN-2027 to 19-MAR-2027",
+    "time": "12:00PM-1:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Oleson, Alannah",
+    "seats": 15,
+    "enrolled": 14,
+    "crosslisted_enrollment": 0,
+    "total_enrollment": 14
+  },
+  {
     "crn": "1318",
     "course": "COMP 3200",
     "section": "1",
@@ -523,8 +540,8 @@
     "instructor": "Oleson, Alannah",
     "seats": 5,
     "enrolled": 0,
-    "crosslisted_enrollment": 17,
-    "total_enrollment": 17
+    "crosslisted_enrollment": 14,
+    "total_enrollment": 14
   },
   {
     "crn": "5222",
@@ -692,8 +709,8 @@
     "room": "",
     "instructor": "Tazi, Faiza",
     "seats": 20,
-    "enrolled": 4,
-    "crosslisted_enrollment": 21,
+    "enrolled": 3,
+    "crosslisted_enrollment": 22,
     "total_enrollment": 25
   },
   {
@@ -709,8 +726,8 @@
     "room": "",
     "instructor": "Tazi, Faiza",
     "seats": 20,
-    "enrolled": 6,
-    "crosslisted_enrollment": 19,
+    "enrolled": 7,
+    "crosslisted_enrollment": 18,
     "total_enrollment": 25
   }
 ]
