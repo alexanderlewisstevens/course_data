@@ -56,7 +56,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1555",
-    "conflicts": "2894,3513,4012,4013"
+    "conflicts": "2894,3513,4012,4013,4398"
   },
   {
     "term": "202730",
@@ -115,7 +115,182 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2942",
-    "conflicts": ""
+    "conflicts": "4397"
+  },
+  {
+    "term": "202730",
+    "college": "ALL",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "4396",
+    "course": "COMP 1113",
+    "section": "1",
+    "title": "Electronics for the Arts 3",
+    "course_type": "Lecture",
+    "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
+    "time": "2:00PM-3:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Hannum, Andrew T.",
+    "seats": 32,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "14:00",
+        "end_24": "15:50",
+        "start_minutes": 840,
+        "end_minutes": 950
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2027-03-29",
+        "end": "2027-06-10"
+      }
+    },
+    "time_start_24": "14:00",
+    "time_end_24": "15:50",
+    "time_start_minutes": 840,
+    "time_end_minutes": 950,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2027-03-29",
+    "date_end": "2027-06-10",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 32,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "4396",
+    "conflicts": "2887,3169,3524"
+  },
+  {
+    "term": "202730",
+    "college": "ALL",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "4397",
+    "course": "COMP 1113",
+    "section": "2",
+    "title": "Electronics for the Arts 3",
+    "course_type": "Lab",
+    "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
+    "time": "12:00PM-1:50PM",
+    "days": "R",
+    "hours": "0",
+    "room": "",
+    "instructor": "Hannum, Andrew T.",
+    "seats": 16,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "12:00",
+        "end_24": "13:50",
+        "start_minutes": 720,
+        "end_minutes": 830
+      },
+      "days": {
+        "list": [
+          "R"
+        ],
+        "canonical": "R"
+      },
+      "dates": {
+        "start": "2027-03-29",
+        "end": "2027-06-10"
+      }
+    },
+    "time_start_24": "12:00",
+    "time_end_24": "13:50",
+    "time_start_minutes": 720,
+    "time_end_minutes": 830,
+    "days_canonical": "R",
+    "days_list": "R",
+    "date_start": "2027-03-29",
+    "date_end": "2027-06-10",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 16,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "4397",
+    "conflicts": "2942"
+  },
+  {
+    "term": "202730",
+    "college": "ALL",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "4398",
+    "course": "COMP 1113",
+    "section": "3",
+    "title": "Electronics for the Arts 3",
+    "course_type": "Lab",
+    "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
+    "time": "2:00PM-3:50PM",
+    "days": "R",
+    "hours": "0",
+    "room": "",
+    "instructor": "Hannum, Andrew T.",
+    "seats": 16,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "14:00",
+        "end_24": "15:50",
+        "start_minutes": 840,
+        "end_minutes": 950
+      },
+      "days": {
+        "list": [
+          "R"
+        ],
+        "canonical": "R"
+      },
+      "dates": {
+        "start": "2027-03-29",
+        "end": "2027-06-10"
+      }
+    },
+    "time_start_24": "14:00",
+    "time_end_24": "15:50",
+    "time_start_minutes": 840,
+    "time_end_minutes": 950,
+    "days_canonical": "R",
+    "days_list": "R",
+    "date_start": "2027-03-29",
+    "date_end": "2027-06-10",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 16,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "4398",
+    "conflicts": "1555,2894,3513,4012,4013"
   },
   {
     "term": "202730",
@@ -132,7 +307,7 @@
     "days": "T,R",
     "hours": "2",
     "room": "",
-    "instructor": "Oleson, Alannah",
+    "instructor": "Sinclair, Jordan",
     "seats": 30,
     "enrolled": 0,
     "exam_meeting_dates": "",
@@ -174,7 +349,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2883",
-    "conflicts": "2160,2889,3523,3525"
+    "conflicts": "2160,3523,3525"
   },
   {
     "term": "202730",
@@ -191,7 +366,7 @@
     "days": "T,R",
     "hours": "2",
     "room": "",
-    "instructor": "Oleson, Alannah",
+    "instructor": "Sinclair, Jordan",
     "seats": 30,
     "enrolled": 0,
     "exam_meeting_dates": "",
@@ -233,7 +408,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2884",
-    "conflicts": "2160,2889,3523,3525"
+    "conflicts": "2160,3523,3525"
   },
   {
     "term": "202730",
@@ -250,7 +425,7 @@
     "days": "M,W",
     "hours": "3",
     "room": "",
-    "instructor": "Stevens, Alexander L.",
+    "instructor": "Tazi, Faiza",
     "seats": 30,
     "enrolled": 0,
     "exam_meeting_dates": "",
@@ -292,7 +467,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2885",
-    "conflicts": "1278,2886,2887,2890,2893,3703"
+    "conflicts": "1278,2890,2893,3703,4400"
   },
   {
     "term": "202730",
@@ -305,11 +480,11 @@
     "title": "Data Struct. & Algorithms I",
     "course_type": "Lecture/Lab",
     "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
-    "time": "10:00AM-11:50AM",
+    "time": "12:00PM-1:50PM",
     "days": "M,W",
     "hours": "3",
     "room": "",
-    "instructor": "Liu, Faan Tone",
+    "instructor": "Stevens, Alexander L.",
     "seats": 30,
     "enrolled": 0,
     "exam_meeting_dates": "",
@@ -319,10 +494,10 @@
     "description": "",
     "normalized": {
       "time": {
-        "start_24": "10:00",
-        "end_24": "11:50",
-        "start_minutes": 600,
-        "end_minutes": 710
+        "start_24": "12:00",
+        "end_24": "13:50",
+        "start_minutes": 720,
+        "end_minutes": 830
       },
       "days": {
         "list": [
@@ -336,10 +511,10 @@
         "end": "2027-06-10"
       }
     },
-    "time_start_24": "10:00",
-    "time_end_24": "11:50",
-    "time_start_minutes": 600,
-    "time_end_minutes": 710,
+    "time_start_24": "12:00",
+    "time_end_24": "13:50",
+    "time_start_minutes": 720,
+    "time_end_minutes": 830,
     "days_canonical": "MW",
     "days_list": "M,W",
     "date_start": "2027-03-29",
@@ -351,7 +526,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2886",
-    "conflicts": "1278,2885,2887,2890,2893,3703"
+    "conflicts": "3168"
   },
   {
     "term": "202730",
@@ -364,11 +539,11 @@
     "title": "Data Struct. & Algorithms I",
     "course_type": "Lecture/Lab",
     "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
-    "time": "10:00AM-11:50AM",
+    "time": "2:00PM-3:50PM",
     "days": "M,W",
     "hours": "3",
     "room": "",
-    "instructor": "Albow, Mohammed M.",
+    "instructor": "Stevens, Alexander L.",
     "seats": 30,
     "enrolled": 0,
     "exam_meeting_dates": "",
@@ -378,10 +553,10 @@
     "description": "",
     "normalized": {
       "time": {
-        "start_24": "10:00",
-        "end_24": "11:50",
-        "start_minutes": 600,
-        "end_minutes": 710
+        "start_24": "14:00",
+        "end_24": "15:50",
+        "start_minutes": 840,
+        "end_minutes": 950
       },
       "days": {
         "list": [
@@ -395,10 +570,10 @@
         "end": "2027-06-10"
       }
     },
-    "time_start_24": "10:00",
-    "time_end_24": "11:50",
-    "time_start_minutes": 600,
-    "time_end_minutes": 710,
+    "time_start_24": "14:00",
+    "time_end_24": "15:50",
+    "time_start_minutes": 840,
+    "time_end_minutes": 950,
     "days_canonical": "MW",
     "days_list": "M,W",
     "date_start": "2027-03-29",
@@ -410,7 +585,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2887",
-    "conflicts": "1278,2885,2886,2890,2893,3703"
+    "conflicts": "3169,3524,4396"
   },
   {
     "term": "202730",
@@ -421,14 +596,14 @@
     "course": "COMP 1353",
     "section": "6",
     "title": "Data Struct. & Algorithms I",
-    "course_type": "Lecture/Lab",
-    "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
-    "time": "10:00AM-11:50AM",
-    "days": "T,R",
+    "course_type": "",
+    "meeting_dates": "",
+    "time": "",
+    "days": "",
     "hours": "3",
     "room": "",
-    "instructor": "Albow, Mohammed M.",
-    "seats": 30,
+    "instructor": "",
+    "seats": 0,
     "enrolled": 0,
     "exam_meeting_dates": "",
     "exam_time": "",
@@ -437,39 +612,36 @@
     "description": "",
     "normalized": {
       "time": {
-        "start_24": "10:00",
-        "end_24": "11:50",
-        "start_minutes": 600,
-        "end_minutes": 710
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
       },
       "days": {
-        "list": [
-          "T",
-          "R"
-        ],
-        "canonical": "TR"
+        "list": [],
+        "canonical": ""
       },
       "dates": {
-        "start": "2027-03-29",
-        "end": "2027-06-10"
+        "start": "",
+        "end": ""
       }
     },
-    "time_start_24": "10:00",
-    "time_end_24": "11:50",
-    "time_start_minutes": 600,
-    "time_end_minutes": 710,
-    "days_canonical": "TR",
-    "days_list": "T,R",
-    "date_start": "2027-03-29",
-    "date_end": "2027-06-10",
-    "gta_eligible": true,
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "",
+    "date_end": "",
+    "gta_eligible": false,
     "crosslist": "",
     "lower_crosslist": true,
-    "total_seats": 30,
+    "total_seats": 0,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2889",
-    "conflicts": "2160,2883,2884,3523,3525"
+    "conflicts": ""
   },
   {
     "term": "202730",
@@ -486,7 +658,7 @@
     "days": "M,W",
     "hours": "4",
     "room": "",
-    "instructor": "Albow, Mohammed M.",
+    "instructor": "Hu, Andrew J.",
     "seats": 30,
     "enrolled": 0,
     "exam_meeting_dates": "",
@@ -528,7 +700,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3168",
-    "conflicts": ""
+    "conflicts": "2886"
   },
   {
     "term": "202730",
@@ -545,7 +717,7 @@
     "days": "M,W",
     "hours": "4",
     "room": "",
-    "instructor": "Albow, Mohammed M.",
+    "instructor": "Hu, Andrew J.",
     "seats": 30,
     "enrolled": 0,
     "exam_meeting_dates": "",
@@ -587,7 +759,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3169",
-    "conflicts": "3524"
+    "conflicts": "2887,3524,4396"
   },
   {
     "term": "202730",
@@ -660,7 +832,7 @@
     "days": "T,R",
     "hours": "4",
     "room": "",
-    "instructor": "Stevens, Alexander L.",
+    "instructor": "Albow, Mohammed M.",
     "seats": 0,
     "enrolled": 0,
     "exam_meeting_dates": "",
@@ -702,7 +874,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3523",
-    "conflicts": "2160,2883,2884,2889,3525"
+    "conflicts": "2160,2883,2884,3525"
   },
   {
     "term": "202730",
@@ -719,7 +891,7 @@
     "days": "M,W",
     "hours": "4",
     "room": "",
-    "instructor": "Xie, Benjamin X.",
+    "instructor": "",
     "seats": 30,
     "enrolled": 0,
     "exam_meeting_dates": "",
@@ -761,7 +933,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3524",
-    "conflicts": "3169"
+    "conflicts": "2887,3169,4396"
   },
   {
     "term": "202730",
@@ -820,7 +992,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3703",
-    "conflicts": "1278,2885,2886,2887,2890,2893"
+    "conflicts": "1278,2885,2890,2893,4400"
   },
   {
     "term": "202730",
@@ -879,7 +1051,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2160",
-    "conflicts": "2883,2884,2889,3523,3525"
+    "conflicts": "2883,2884,3523,3525"
   },
   {
     "term": "202730",
@@ -896,7 +1068,7 @@
     "days": "M,W",
     "hours": "4",
     "room": "",
-    "instructor": "",
+    "instructor": "Petrehn, Sydney M.",
     "seats": 25,
     "enrolled": 0,
     "exam_meeting_dates": "",
@@ -932,12 +1104,12 @@
     "date_start": "2027-03-29",
     "date_end": "2027-06-10",
     "gta_eligible": true,
-    "crosslist": "",
+    "crosslisted_crn": "2639,4399",
+    "crosslist": "4399",
     "lower_crosslist": true,
     "total_seats": 25,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "crosslisted_crn": "2639",
     "conflicts": "2005,2626,2627,3512"
   },
   {
@@ -955,7 +1127,7 @@
     "days": "M,W",
     "hours": "4",
     "room": "",
-    "instructor": "Lopez, Mario A.",
+    "instructor": "Albow, Mohammed M.",
     "seats": 32,
     "enrolled": 0,
     "exam_meeting_dates": "",
@@ -991,13 +1163,13 @@
     "date_start": "2027-03-29",
     "date_end": "2027-06-10",
     "gta_eligible": true,
-    "crosslist": "",
+    "crosslisted_crn": "1278,4400",
+    "crosslist": "4400",
     "lower_crosslist": true,
-    "total_seats": 32,
+    "total_seats": 44,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "crosslisted_crn": "1278",
-    "conflicts": "2885,2886,2887,2890,2893,3703"
+    "conflicts": "2885,2890,2893,3703"
   },
   {
     "term": "202730",
@@ -1073,7 +1245,7 @@
     "days": "T,R",
     "hours": "4",
     "room": "",
-    "instructor": "Hannum, Andrew T.",
+    "instructor": "Kraft, Aaron R.",
     "seats": 30,
     "enrolled": 0,
     "exam_meeting_dates": "",
@@ -1115,7 +1287,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3525",
-    "conflicts": "2160,2883,2884,2889,3523"
+    "conflicts": "2160,2883,2884,3523"
   },
   {
     "term": "202730",
@@ -1126,10 +1298,10 @@
     "course": "COMP 3421",
     "section": "101",
     "title": "Database Organization & Mgmt I",
-    "course_type": "Online/Distance",
-    "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
-    "time": "5:00PM-6:50PM",
-    "days": "W",
+    "course_type": "",
+    "meeting_dates": "",
+    "time": "",
+    "days": "",
     "hours": "4",
     "room": "",
     "instructor": "",
@@ -1142,38 +1314,36 @@
     "description": "",
     "normalized": {
       "time": {
-        "start_24": "17:00",
-        "end_24": "18:50",
-        "start_minutes": 1020,
-        "end_minutes": 1130
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
       },
       "days": {
-        "list": [
-          "W"
-        ],
-        "canonical": "W"
+        "list": [],
+        "canonical": ""
       },
       "dates": {
-        "start": "2027-03-29",
-        "end": "2027-06-10"
+        "start": "",
+        "end": ""
       }
     },
-    "time_start_24": "17:00",
-    "time_end_24": "18:50",
-    "time_start_minutes": 1020,
-    "time_end_minutes": 1130,
-    "days_canonical": "W",
-    "days_list": "W",
-    "date_start": "2027-03-29",
-    "date_end": "2027-06-10",
-    "gta_eligible": true,
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "",
+    "date_end": "",
+    "gta_eligible": false,
     "crosslist": "",
     "lower_crosslist": true,
     "total_seats": 25,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2454",
-    "conflicts": "2005,2624,2638,2643,3207,3512"
+    "conflicts": ""
   },
   {
     "term": "202730",
@@ -1291,7 +1461,7 @@
     "total_seats": 25,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "1555,2894,3513"
+    "conflicts": "1555,2894,3513,4398"
   },
   {
     "term": "202730",
@@ -1350,7 +1520,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2894",
-    "conflicts": "1555,3513,4012,4013"
+    "conflicts": "1555,3513,4012,4013,4398"
   },
   {
     "term": "202730",
@@ -1409,7 +1579,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3513",
-    "conflicts": "1555,2894,4012,4013"
+    "conflicts": "1555,2894,4012,4013,4398"
   },
   {
     "term": "202730",
@@ -1468,7 +1638,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2893",
-    "conflicts": "1278,2885,2886,2887,2890,3703"
+    "conflicts": "1278,2885,2890,3703,4400"
   },
   {
     "term": "202730",
@@ -1586,7 +1756,7 @@
     "total_seats": 46,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "2005,2454,2455,2624,3207,3512"
+    "conflicts": "2005,2455,2624,3207,3512"
   },
   {
     "term": "202730",
@@ -1645,7 +1815,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2624",
-    "conflicts": "2454,2455,2638,2643,3207"
+    "conflicts": "2455,2638,2643,3207"
   },
   {
     "term": "202730",
@@ -1704,7 +1874,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3512",
-    "conflicts": "2005,2454,2455,2626,2627,2638,2639,2643,3207"
+    "conflicts": "2005,2455,2626,2627,2638,2639,2643,3207,4399"
   },
   {
     "term": "202730",
@@ -1762,7 +1932,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2005",
-    "conflicts": "2454,2627,2638,2639,2643,3207,3512"
+    "conflicts": "2627,2638,2639,2643,3207,3512,4399"
   },
   {
     "term": "202730",
@@ -2324,7 +2494,125 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2626",
-    "conflicts": "2639,3512"
+    "conflicts": "2639,3512,4399"
+  },
+  {
+    "term": "202730",
+    "college": "ALL",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "4399",
+    "course": "COMP 4356",
+    "section": "1",
+    "title": "Introductory C/C++ Programming",
+    "course_type": "Lecture",
+    "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
+    "time": "7:00PM-8:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Petrehn, Sydney M.",
+    "seats": 0,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "19:00",
+        "end_24": "20:50",
+        "start_minutes": 1140,
+        "end_minutes": 1250
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2027-03-29",
+        "end": "2027-06-10"
+      }
+    },
+    "time_start_24": "19:00",
+    "time_end_24": "20:50",
+    "time_start_minutes": 1140,
+    "time_end_minutes": 1250,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2027-03-29",
+    "date_end": "2027-06-10",
+    "gta_eligible": false,
+    "crosslisted_crn": "2639,4399",
+    "crosslist": "2639",
+    "lower_crosslist": false,
+    "total_seats": 25,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "conflicts": "2005,2626,2627,3512"
+  },
+  {
+    "term": "202730",
+    "college": "ALL",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "4400",
+    "course": "COMP 4371",
+    "section": "1",
+    "title": "Data Structures &  Algorithms",
+    "course_type": "Lecture",
+    "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
+    "time": "10:00AM-11:50AM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Albow, Mohammed M.",
+    "seats": 12,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "10:00",
+        "end_24": "11:50",
+        "start_minutes": 600,
+        "end_minutes": 710
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2027-03-29",
+        "end": "2027-06-10"
+      }
+    },
+    "time_start_24": "10:00",
+    "time_end_24": "11:50",
+    "time_start_minutes": 600,
+    "time_end_minutes": 710,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2027-03-29",
+    "date_end": "2027-06-10",
+    "gta_eligible": true,
+    "crosslisted_crn": "1278,4400",
+    "crosslist": "1278",
+    "lower_crosslist": false,
+    "total_seats": 44,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "conflicts": "2885,2890,2893,3703"
   },
   {
     "term": "202730",
@@ -2441,7 +2729,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2627",
-    "conflicts": "2005,2639,3512"
+    "conflicts": "2005,2639,3512,4399"
   },
   {
     "term": "202730",
@@ -2734,7 +3022,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3207",
-    "conflicts": "2005,2454,2455,2624,2638,2643,3512"
+    "conflicts": "2005,2455,2624,2638,2643,3512"
   },
   {
     "term": "202730",
@@ -2909,7 +3197,7 @@
     "total_seats": 25,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "1555,2894,3513"
+    "conflicts": "1555,2894,3513,4398"
   },
   {
     "term": "202730",
@@ -2968,7 +3256,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2890",
-    "conflicts": "1278,2885,2886,2887,2893,3703"
+    "conflicts": "1278,2885,2893,3703,4400"
   },
   {
     "term": "202730",
@@ -3086,7 +3374,7 @@
     "total_seats": 46,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "2005,2454,2455,2624,3207,3512"
+    "conflicts": "2005,2455,2624,3207,3512"
   },
   {
     "term": "202730",
