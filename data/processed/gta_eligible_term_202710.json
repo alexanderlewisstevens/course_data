@@ -114,9 +114,9 @@
     "room": "ECS 401",
     "instructor": "Sinclair, Jordan",
     "seats": 27,
-    "enrolled": 13,
+    "enrolled": 14,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 13
+    "total_enrollment": 14
   },
   {
     "crn": "2824",
@@ -672,7 +672,7 @@
     "time": "5:00PM-6:50PM",
     "days": "M,W",
     "hours": "4",
-    "room": "ECS 410",
+    "room": "ECS 300",
     "instructor": "Durso, Catherine S.",
     "seats": 25,
     "enrolled": 12,
