@@ -2,7 +2,7 @@
 
 Minimal scraper for the DU “Course Offerings Search” legacy site. It POSTs the same forms as the browser, parses the course table, and writes CSV + JSON.
 
-- Source: https://apps25.du.edu:8446/mdb/pducrs.p_duSlctCrsOff
+- Source: https://apps25.du.edu/mdb/pducrs.p_duSlctCrsOff
 - Frequency: GitHub Actions runs twice daily (02:00 / 14:00 UTC) via `.github/workflows/scrape.yml`.
 - Outputs: per-term CSV/JSON in `data/raw/` (e.g., `course_COMP_202610.csv/.json`) and a combined raw JSON `data/json/course_all.json`.
 - Processed outputs: `data/processed/course_all_processed.json` (master). Enrichments include:
@@ -11,6 +11,12 @@ Minimal scraper for the DU “Course Offerings Search” legacy site. It POSTs t
   - GTA flag: `gta_eligible` is true when seats > 0 and course_type contains lecture/lab/online/distance.
   - Time/day helpers: flattened `time_start_24`/`time_end_24`, `time_start_minutes`/`time_end_minutes`, `days_canonical`/`days_list`, `date_start`/`date_end`, plus the nested `normalized` block.
   - Rows are sorted by term, then course number, then section/CRN for consistency.
+
+### Scrape failures and recovery
+
+A failed live run on `main` pauses the workflow and leaves the last published course feed available. A scrape that omits a previously published term fails before publishing.
+
+After fixing the cause, open **Actions → scrape-courses**, choose **Enable workflow**, and run it on `main` with **dry_run** checked. A dry run validates the fetched data and leaves the published feed alone. After it passes, run it with **dry_run** unchecked to publish immediately, or wait for the next scheduled run.
 
 Project layout (lean):
 - `data/raw/`: per-term scrapes.

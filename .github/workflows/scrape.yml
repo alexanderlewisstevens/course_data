@@ -5,28 +5,58 @@ on:
     - cron: "0 2 * * *"
     - cron: "0 14 * * *"
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Scrape and validate without publishing course data
+        type: boolean
+        default: true
 
-permissions:
-  contents: write
+run-name: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'Course scrape (dry run)' || 'Course scrape' }}
+
+concurrency:
+  group: course-scrape
+  cancel-in-progress: false
+
+permissions: {}
 
 jobs:
   scrape:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      actions: read
+      contents: write
     steps:
+      - name: Check workflow is enabled
+        id: workflow_state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          state=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/scrape.yml" --jq .state)
+          echo "state=$state" >> "$GITHUB_OUTPUT"
+          if [ "$state" != active ]; then
+            echo "::notice::Course scrape is paused. Enable the workflow in GitHub Actions to resume."
+          fi
+
       - name: Checkout
+        if: steps.workflow_state.outputs.state == 'active'
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
       - name: Setup Python
+        if: steps.workflow_state.outputs.state == 'active'
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
       - name: Install dependencies
+        if: steps.workflow_state.outputs.state == 'active'
         run: pip install -r requirements.txt
 
       - name: Run scrapes
+        if: steps.workflow_state.outputs.state == 'active'
+        timeout-minutes: 6
         run: |
           mkdir -p data/json
           python - <<'PY'
@@ -44,7 +74,7 @@ jobs:
 
           import config
 
-          BASE_URL = "https://apps25.du.edu:8446/mdb/pducrs.p_duSlctCrsOff"
+          BASE_URL = "https://apps25.du.edu/mdb/pducrs.p_duSlctCrsOff"
 
 
           def term_year(term_code: str) -> int | None:
@@ -112,6 +142,9 @@ jobs:
               success_terms.add(term)
               successful_active_files.extend(term_files)
 
+          if not success_terms:
+              raise SystemExit("No current or upcoming course terms could be scraped.")
+
           historical_cache_files: list[Path] = []
           for subj in config.SUBJECTS:
               for path in sorted(data_dir.glob(f"course_{subj}_*.json")):
@@ -135,6 +168,13 @@ jobs:
           all_rows: list[dict] = []
           for input_path in selected_input_paths:
               all_rows.extend(json.loads(input_path.read_text()))
+
+          published = data_dir / "processed/course_all_processed.json"
+          if published.exists():
+              published_terms = {row["term"] for row in json.loads(published.read_text())}
+              missing_terms = published_terms - {row["term"] for row in all_rows}
+              if missing_terms:
+                  raise SystemExit(f"Scrape omitted previously published terms: {sorted(missing_terms)}")
 
           combined = Path("data/json/course_all.json")
           combined.parent.mkdir(parents=True, exist_ok=True)
@@ -165,11 +205,16 @@ jobs:
           print(f"combined_rows={len(all_rows)} -> {combined}")
           PY
 
+      - name: Validate course feed
+        if: steps.workflow_state.outputs.state == 'active'
+        run: python scripts/validate_processed.py data/processed/course_all_processed.json
+
       - name: Commit and push if changed
+        if: steps.workflow_state.outputs.state == 'active' && github.ref == 'refs/heads/main' && !inputs.dry_run
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/*.csv data/*.json data/json/*.json data/processed/*.json data/processed/*.csv || true
+          git add data/*.csv data/*.json data/json/*.json data/processed/*.json data/processed/*.csv
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
@@ -177,3 +222,18 @@ jobs:
             git pull --rebase origin main
             git push
           fi
+
+  pause-after-failure:
+    needs: scrape
+    if: ${{ failure() && needs.scrape.result == 'failure' && github.ref == 'refs/heads/main' && !inputs.dry_run }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      actions: write
+    steps:
+      - name: Pause the course scrape schedule
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow disable scrape.yml --repo "$GITHUB_REPOSITORY"
+          echo "::warning::Course scrape paused after a failed live run. Fix the failure and re-enable it in GitHub Actions."

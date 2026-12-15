@@ -22,7 +22,7 @@ from typing import Optional
 import requests
 from bs4 import BeautifulSoup
 
-BASE_URL = "https://apps25.du.edu:8446/mdb/"
+BASE_URL = "https://apps25.du.edu/mdb/"
 COURSE_LIST_PATH = pathlib.Path("data/sample_courses.csv")
 COURSE_JSON_PATH = pathlib.Path("data/json/sample_courses.json")
 TIMEOUT = 30  # seconds
