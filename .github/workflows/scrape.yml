@@ -66,6 +66,7 @@ jobs:
           import json
           import re
           import subprocess
+          import time
           from pathlib import Path
           from zoneinfo import ZoneInfo
 
@@ -119,7 +120,10 @@ jobs:
           failed_terms: set[str] = set()
           successful_active_files: list[Path] = []
 
-          for term in active_terms:
+          for index, term in enumerate(active_terms):
+              if index:
+                  # Keep the requests spread out across the university's course listing service.
+                  time.sleep(8)
               term_failed = False
               term_files: list[Path] = []
               for subj in config.SUBJECTS:
