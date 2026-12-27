@@ -1,7 +1,7 @@
 [
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3651",
@@ -15,8 +15,8 @@
     "hours": "4",
     "room": "ECS 200",
     "instructor": "Gao, Sky T.",
-    "seats": 30,
-    "enrolled": 30,
+    "seats": 32,
+    "enrolled": 32,
     "exam_meeting_dates": "16-MAR-2027 to 16-MAR-2027",
     "exam_time": "10:00AM-11:50AM",
     "exam_days": "T",
@@ -52,15 +52,16 @@
     "gta_eligible": true,
     "crosslist": "",
     "lower_crosslist": true,
-    "total_seats": 30,
-    "total_enrollment": 30,
+    "total_seats": 32,
+    "total_enrollment": 32,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3651",
-    "conflicts": "2822,3035,3881,4883"
+    "conflicts": "2822,3035,3881,4883",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4870",
@@ -75,7 +76,7 @@
     "room": "ECS 200",
     "instructor": "Hannum, Andrew T.",
     "seats": 32,
-    "enrolled": 27,
+    "enrolled": 30,
     "exam_meeting_dates": "17-MAR-2027 to 17-MAR-2027",
     "exam_time": "2:00PM-3:50PM",
     "exam_days": "W",
@@ -112,14 +113,15 @@
     "crosslist": "",
     "lower_crosslist": true,
     "total_seats": 32,
-    "total_enrollment": 27,
+    "total_enrollment": 30,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4870",
-    "conflicts": "1318,2827,5222"
+    "conflicts": "1318,2827,5222",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "5076",
@@ -127,14 +129,14 @@
     "section": "4",
     "title": "Electronics for the Arts 2",
     "course_type": "Lab",
-    "meeting_dates": "04-JAN-2027 to 19-MAR-2027",
+    "meeting_dates": "04-JAN-2027 to 15-MAR-2027",
     "time": "12:00PM-1:50PM",
     "days": "R",
     "hours": "0",
     "room": "ECS 334",
     "instructor": "Hannum, Andrew T.",
     "seats": 16,
-    "enrolled": 14,
+    "enrolled": 15,
     "exam_meeting_dates": "",
     "exam_time": "",
     "exam_days": "",
@@ -155,7 +157,7 @@
       },
       "dates": {
         "start": "2027-01-04",
-        "end": "2027-03-19"
+        "end": "2027-03-15"
       }
     },
     "time_start_24": "12:00",
@@ -165,19 +167,20 @@
     "days_canonical": "R",
     "days_list": "R",
     "date_start": "2027-01-04",
-    "date_end": "2027-03-19",
+    "date_end": "2027-03-15",
     "gta_eligible": true,
     "crosslist": "",
     "lower_crosslist": true,
     "total_seats": 16,
-    "total_enrollment": 14,
+    "total_enrollment": 15,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "5076",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "5077",
@@ -185,14 +188,14 @@
     "section": "5",
     "title": "Electronics for the Arts 2",
     "course_type": "Lab",
-    "meeting_dates": "04-JAN-2027 to 19-MAR-2027",
+    "meeting_dates": "04-JAN-2027 to 15-MAR-2027",
     "time": "2:00PM-3:50PM",
     "days": "R",
     "hours": "0",
     "room": "ECS 334",
     "instructor": "Hannum, Andrew T.",
     "seats": 16,
-    "enrolled": 13,
+    "enrolled": 15,
     "exam_meeting_dates": "",
     "exam_time": "",
     "exam_days": "",
@@ -213,7 +216,7 @@
       },
       "dates": {
         "start": "2027-01-04",
-        "end": "2027-03-19"
+        "end": "2027-03-15"
       }
     },
     "time_start_24": "14:00",
@@ -223,19 +226,20 @@
     "days_canonical": "R",
     "days_list": "R",
     "date_start": "2027-01-04",
-    "date_end": "2027-03-19",
+    "date_end": "2027-03-15",
     "gta_eligible": true,
     "crosslist": "",
     "lower_crosslist": true,
     "total_seats": 16,
-    "total_enrollment": 13,
+    "total_enrollment": 15,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "5077",
-    "conflicts": "2819,2820,3062"
+    "conflicts": "2819,2820,3062",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2819",
@@ -290,11 +294,12 @@
     "total_enrollment": 30,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2819",
-    "conflicts": "3062,5077"
+    "conflicts": "3062,5077",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2820",
@@ -309,7 +314,7 @@
     "room": "ECS 201",
     "instructor": "Hu, Andrew J.",
     "seats": 30,
-    "enrolled": 29,
+    "enrolled": 30,
     "exam_meeting_dates": "",
     "exam_time": "",
     "exam_days": "",
@@ -346,14 +351,15 @@
     "crosslist": "",
     "lower_crosslist": true,
     "total_seats": 30,
-    "total_enrollment": 29,
+    "total_enrollment": 30,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2820",
-    "conflicts": "3062,5077"
+    "conflicts": "3062,5077",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2822",
@@ -368,7 +374,7 @@
     "room": "ECS 401",
     "instructor": "Sinclair, Jordan",
     "seats": 27,
-    "enrolled": 14,
+    "enrolled": 15,
     "exam_meeting_dates": "16-MAR-2027 to 16-MAR-2027",
     "exam_time": "10:00AM-11:50AM",
     "exam_days": "T",
@@ -405,14 +411,15 @@
     "crosslist": "",
     "lower_crosslist": true,
     "total_seats": 27,
-    "total_enrollment": 14,
+    "total_enrollment": 15,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2822",
-    "conflicts": "3035,3651,3881,4883"
+    "conflicts": "3035,3651,3881,4883",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2824",
@@ -467,11 +474,12 @@
     "total_enrollment": 13,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2824",
-    "conflicts": "2049"
+    "conflicts": "2049",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2827",
@@ -526,11 +534,12 @@
     "total_enrollment": 30,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2827",
-    "conflicts": "1318,4870,5222"
+    "conflicts": "1318,4870,5222",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3062",
@@ -585,11 +594,12 @@
     "total_enrollment": 13,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3062",
-    "conflicts": "2819,2820,5077"
+    "conflicts": "2819,2820,5077",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2049",
@@ -644,11 +654,12 @@
     "total_enrollment": 17,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2049",
-    "conflicts": "2824"
+    "conflicts": "2824",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2638",
@@ -663,7 +674,7 @@
     "room": "ECS 301",
     "instructor": "Albow, Mohammed M.",
     "seats": 35,
-    "enrolled": 15,
+    "enrolled": 16,
     "exam_meeting_dates": "17-MAR-2027 to 17-MAR-2027",
     "exam_time": "12:00PM-1:50PM",
     "exam_days": "W",
@@ -700,14 +711,15 @@
     "crosslist": "",
     "lower_crosslist": true,
     "total_seats": 35,
-    "total_enrollment": 15,
+    "total_enrollment": 16,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2638",
-    "conflicts": "3234,4884,5289,5291"
+    "conflicts": "3234,4884,5289,5291",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3035",
@@ -723,9 +735,9 @@
     "instructor": "Anjum, Iffat",
     "seats": 25,
     "enrolled": 6,
-    "exam_meeting_dates": "",
-    "exam_time": "",
-    "exam_days": "",
+    "exam_meeting_dates": "16-MAR-2027 to 16-MAR-2027",
+    "exam_time": "10:00AM-11:50AM",
+    "exam_days": "T",
     "exam_room": "",
     "description": "",
     "normalized": {
@@ -762,11 +774,12 @@
     "total_enrollment": 6,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3035",
-    "conflicts": "2822,3651,3881,4883"
+    "conflicts": "2822,3651,3881,4883",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4374",
@@ -781,7 +794,7 @@
     "room": "",
     "instructor": "Rutherford, Matthew J.",
     "seats": 50,
-    "enrolled": 6,
+    "enrolled": 5,
     "exam_meeting_dates": "",
     "exam_time": "",
     "exam_days": "",
@@ -815,14 +828,17 @@
     "crosslist": "",
     "lower_crosslist": true,
     "total_seats": 50,
-    "total_enrollment": 6,
+    "total_enrollment": 5,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4374",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": [
+      "meeting time unknown"
+    ]
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "5289",
@@ -830,17 +846,17 @@
     "section": "1",
     "title": "User Experience Design Methods",
     "course_type": "Lecture",
-    "meeting_dates": "04-JAN-2027 to 19-MAR-2027",
+    "meeting_dates": "04-JAN-2027 to 15-MAR-2027",
     "time": "12:00PM-1:50PM",
     "days": "M,W",
     "hours": "4",
-    "room": "",
+    "room": "ECS 201",
     "instructor": "Oleson, Alannah",
     "seats": 15,
     "enrolled": 15,
-    "exam_meeting_dates": "",
-    "exam_time": "",
-    "exam_days": "",
+    "exam_meeting_dates": "17-MAR-2027 to 17-MAR-2027",
+    "exam_time": "12:00PM-1:50PM",
+    "exam_days": "W",
     "exam_room": "",
     "description": "",
     "normalized": {
@@ -859,7 +875,7 @@
       },
       "dates": {
         "start": "2027-01-04",
-        "end": "2027-03-19"
+        "end": "2027-03-15"
       }
     },
     "time_start_24": "12:00",
@@ -869,19 +885,22 @@
     "days_canonical": "MW",
     "days_list": "M,W",
     "date_start": "2027-01-04",
-    "date_end": "2027-03-19",
+    "date_end": "2027-03-15",
     "gta_eligible": true,
     "crosslisted_crn": "5289,5291",
     "crosslist": "5291",
     "lower_crosslist": true,
     "total_seats": 20,
-    "total_enrollment": 15,
-    "crosslisted_enrollment": 0,
-    "conflicts": "2638,3234,4884"
+    "total_enrollment": 16,
+    "crosslisted_enrollment": 1,
+    "conflicts": "2638,3234,4884",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "1318",
@@ -896,7 +915,7 @@
     "room": "ECS 400",
     "instructor": "Kraft, Aaron R.",
     "seats": 15,
-    "enrolled": 7,
+    "enrolled": 11,
     "exam_meeting_dates": "17-MAR-2027 to 17-MAR-2027",
     "exam_time": "2:00PM-3:50PM",
     "exam_days": "W",
@@ -934,13 +953,16 @@
     "crosslist": "5222",
     "lower_crosslist": true,
     "total_seats": 40,
-    "total_enrollment": 15,
+    "total_enrollment": 19,
     "crosslisted_enrollment": 8,
-    "conflicts": "2827,4870"
+    "conflicts": "2827,4870",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3928",
@@ -956,10 +978,10 @@
     "instructor": "Kraft, Aaron R.",
     "seats": 12,
     "enrolled": 9,
-    "exam_meeting_dates": "",
-    "exam_time": "",
-    "exam_days": "",
-    "exam_room": "",
+    "exam_meeting_dates": "18-MAR-2027 to 18-MAR-2027",
+    "exam_time": "4:00PM-5:50PM",
+    "exam_days": "R",
+    "exam_room": "ECS 201",
     "description": "",
     "normalized": {
       "time": {
@@ -993,13 +1015,16 @@
     "crosslist": "3034",
     "lower_crosslist": true,
     "total_seats": 29,
-    "total_enrollment": 14,
-    "crosslisted_enrollment": 5,
-    "conflicts": "1952,2455,3489,4378,4379,4869,5148,5237"
+    "total_enrollment": 15,
+    "crosslisted_enrollment": 6,
+    "conflicts": "1952,2455,3489,4378,4379,5237,5358",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3881",
@@ -1054,11 +1079,14 @@
     "total_seats": 34,
     "total_enrollment": 12,
     "crosslisted_enrollment": 6,
-    "conflicts": "2822,3035,3651"
+    "conflicts": "2822,3035,3651",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3030",
@@ -1113,11 +1141,12 @@
     "total_enrollment": 12,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3030",
-    "conflicts": "4376,4381,4944"
+    "conflicts": "4376,4381,4944",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3234",
@@ -1132,7 +1161,7 @@
     "room": "ECS 300",
     "instructor": "Hannum, Andrew T.",
     "seats": 29,
-    "enrolled": 14,
+    "enrolled": 15,
     "exam_meeting_dates": "17-MAR-2027 to 17-MAR-2027",
     "exam_time": "12:00PM-1:50PM",
     "exam_days": "W",
@@ -1170,13 +1199,16 @@
     "crosslist": "4884",
     "lower_crosslist": true,
     "total_seats": 37,
-    "total_enrollment": 16,
-    "crosslisted_enrollment": 2,
-    "conflicts": "2638,5289,5291"
+    "total_enrollment": 19,
+    "crosslisted_enrollment": 4,
+    "conflicts": "2638,5289,5291",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3848",
@@ -1191,7 +1223,7 @@
     "room": "ECS 301",
     "instructor": "Petrehn, Sydney M.",
     "seats": 20,
-    "enrolled": 19,
+    "enrolled": 20,
     "exam_meeting_dates": "",
     "exam_time": "",
     "exam_days": "",
@@ -1229,32 +1261,94 @@
     "crosslist": "3846",
     "lower_crosslist": true,
     "total_seats": 40,
-    "total_enrollment": 32,
-    "crosslisted_enrollment": 13,
-    "conflicts": "1952,2633,3489"
+    "total_enrollment": 39,
+    "crosslisted_enrollment": 19,
+    "conflicts": "1952,2633,3489",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4869",
     "course": "COMP 3705",
     "section": "1",
     "title": "Topics in Computer Science",
+    "course_type": "",
+    "meeting_dates": "",
+    "time": "",
+    "days": "",
+    "hours": "4",
+    "room": "",
+    "instructor": "",
+    "seats": 0,
+    "enrolled": 3,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
+      },
+      "days": {
+        "list": [],
+        "canonical": ""
+      },
+      "dates": {
+        "start": "",
+        "end": ""
+      }
+    },
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "",
+    "date_end": "",
+    "gta_eligible": false,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 0,
+    "total_enrollment": 3,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "4869",
+    "conflicts": "",
+    "gta_review": [
+      "enrolled with zero seats"
+    ]
+  },
+  {
+    "term": "202710",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "5358",
+    "course": "COMP 3732",
+    "section": "1",
+    "title": "Human-Centered Data Sec & Priv",
     "course_type": "Lecture",
     "meeting_dates": "04-JAN-2027 to 15-MAR-2027",
     "time": "5:00PM-6:50PM",
     "days": "M,W",
     "hours": "4",
-    "room": "ECS 400",
+    "room": "ECS 410",
     "instructor": "Tazi, Faiza",
-    "seats": 25,
-    "enrolled": 16,
-    "exam_meeting_dates": "",
-    "exam_time": "",
-    "exam_days": "",
-    "exam_room": "",
+    "seats": 15,
+    "enrolled": 11,
+    "exam_meeting_dates": "18-MAR-2027 to 18-MAR-2027",
+    "exam_time": "4:00PM-5:50PM",
+    "exam_days": "R",
+    "exam_room": "ECS 410",
     "description": "",
     "normalized": {
       "time": {
@@ -1284,17 +1378,20 @@
     "date_start": "2027-01-04",
     "date_end": "2027-03-15",
     "gta_eligible": true,
-    "crosslisted_crn": "4869,5148,5237",
-    "crosslist": "5148,5237",
+    "crosslisted_crn": "5237,5358",
+    "crosslist": "5237",
     "lower_crosslist": true,
-    "total_seats": 65,
-    "total_enrollment": 26,
-    "crosslisted_enrollment": 10,
-    "conflicts": "1952,2455,3034,3489,3928,4378,4379"
+    "total_seats": 35,
+    "total_enrollment": 24,
+    "crosslisted_enrollment": 13,
+    "conflicts": "1952,2455,3034,3489,3928,4378,4379",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3489",
@@ -1306,7 +1403,7 @@
     "time": "6:00PM-7:50PM",
     "days": "M,W",
     "hours": "4",
-    "room": "ECS",
+    "room": "ECS 400",
     "instructor": "Dunagan, Ryan A.",
     "seats": 20,
     "enrolled": 11,
@@ -1349,11 +1446,12 @@
     "total_enrollment": 11,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3489",
-    "conflicts": "1952,2455,2633,3034,3846,3848,3928,4378,4379,4869,5148,5237"
+    "conflicts": "1952,2455,2633,3034,3846,3848,3928,4378,4379,5237,5358",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3490",
@@ -1408,11 +1506,12 @@
     "total_enrollment": 5,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3490",
-    "conflicts": "2454,4375,4376,4381,4889,4944"
+    "conflicts": "2454,4375,4376,4381,4889,4944",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "1952",
@@ -1466,11 +1565,12 @@
     "total_enrollment": 8,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1952",
-    "conflicts": "2455,2633,3034,3489,3846,3848,3928,4379,4869,5148,5237"
+    "conflicts": "2455,2633,3034,3489,3846,3848,3928,4379,5237,5358",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "1694",
@@ -1522,11 +1622,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1694",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2353",
@@ -1578,11 +1679,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2353",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3053",
@@ -1634,11 +1736,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3053",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2093",
@@ -1690,11 +1793,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2093",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2102",
@@ -1746,11 +1850,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2102",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2213",
@@ -1804,11 +1909,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2213",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2352",
@@ -1860,11 +1966,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2352",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2481",
@@ -1879,7 +1986,7 @@
     "room": "",
     "instructor": "Albow, Mohammed M.",
     "seats": 15,
-    "enrolled": 0,
+    "enrolled": 1,
     "exam_meeting_dates": "",
     "exam_time": "",
     "exam_days": "",
@@ -1913,14 +2020,15 @@
     "crosslist": "",
     "lower_crosslist": true,
     "total_seats": 15,
-    "total_enrollment": 0,
+    "total_enrollment": 1,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2481",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2489",
@@ -1972,11 +2080,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2489",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "1352",
@@ -2028,11 +2137,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1352",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "1832",
@@ -2084,11 +2194,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1832",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "5193",
@@ -2140,11 +2251,12 @@
     "total_enrollment": 1,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "5193",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4889",
@@ -2159,7 +2271,7 @@
     "room": "ECS 201",
     "instructor": "Stevens, Alexander L.",
     "seats": 30,
-    "enrolled": 9,
+    "enrolled": 12,
     "exam_meeting_dates": "",
     "exam_time": "",
     "exam_days": "",
@@ -2196,14 +2308,15 @@
     "crosslist": "",
     "lower_crosslist": true,
     "total_seats": 30,
-    "total_enrollment": 9,
+    "total_enrollment": 12,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4889",
-    "conflicts": "2454,3490,4375"
+    "conflicts": "2454,3490,4375",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4375",
@@ -2218,7 +2331,7 @@
     "room": "",
     "instructor": "Sinclair, Jordan",
     "seats": 25,
-    "enrolled": 9,
+    "enrolled": 11,
     "exam_meeting_dates": "",
     "exam_time": "",
     "exam_days": "",
@@ -2254,14 +2367,15 @@
     "crosslist": "",
     "lower_crosslist": true,
     "total_seats": 25,
-    "total_enrollment": 9,
+    "total_enrollment": 11,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4375",
-    "conflicts": "2454,3490,4889"
+    "conflicts": "2454,3490,4889",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4376",
@@ -2276,7 +2390,7 @@
     "room": "ECS 400",
     "instructor": "Gao, Sky T.",
     "seats": 30,
-    "enrolled": 20,
+    "enrolled": 24,
     "exam_meeting_dates": "",
     "exam_time": "",
     "exam_days": "",
@@ -2313,14 +2427,15 @@
     "crosslist": "",
     "lower_crosslist": true,
     "total_seats": 30,
-    "total_enrollment": 20,
+    "total_enrollment": 24,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4376",
-    "conflicts": "3030,3490,4381,4944"
+    "conflicts": "3030,3490,4381,4944",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4944",
@@ -2335,7 +2450,7 @@
     "room": "",
     "instructor": "Connin, Sean L.",
     "seats": 25,
-    "enrolled": 16,
+    "enrolled": 18,
     "exam_meeting_dates": "",
     "exam_time": "",
     "exam_days": "",
@@ -2371,14 +2486,15 @@
     "crosslist": "",
     "lower_crosslist": true,
     "total_seats": 25,
-    "total_enrollment": 16,
+    "total_enrollment": 18,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4944",
-    "conflicts": "3030,3490,4376"
+    "conflicts": "3030,3490,4376",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4378",
@@ -2393,7 +2509,7 @@
     "room": "",
     "instructor": "Sawle, Paul L.",
     "seats": 25,
-    "enrolled": 7,
+    "enrolled": 11,
     "exam_meeting_dates": "",
     "exam_time": "",
     "exam_days": "",
@@ -2429,14 +2545,15 @@
     "crosslist": "",
     "lower_crosslist": true,
     "total_seats": 25,
-    "total_enrollment": 7,
+    "total_enrollment": 11,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4378",
-    "conflicts": "2455,3034,3489,3928,4379,4869,5148,5237"
+    "conflicts": "2455,3034,3489,3928,4379,5237,5358",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4379",
@@ -2451,7 +2568,7 @@
     "room": "ECS 200",
     "instructor": "Kossek, Wojciech K.",
     "seats": 30,
-    "enrolled": 5,
+    "enrolled": 7,
     "exam_meeting_dates": "",
     "exam_time": "",
     "exam_days": "",
@@ -2488,14 +2605,15 @@
     "crosslist": "",
     "lower_crosslist": true,
     "total_seats": 30,
-    "total_enrollment": 5,
+    "total_enrollment": 7,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4379",
-    "conflicts": "1952,2455,3034,3489,3928,4378,4869,5148,5237"
+    "conflicts": "1952,2455,3034,3489,3928,4378,5237,5358",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "5291",
@@ -2503,17 +2621,17 @@
     "section": "1",
     "title": "UX Design Methods",
     "course_type": "Lecture",
-    "meeting_dates": "04-JAN-2027 to 19-MAR-2027",
+    "meeting_dates": "04-JAN-2027 to 15-MAR-2027",
     "time": "12:00PM-1:50PM",
     "days": "M,W",
     "hours": "4",
-    "room": "",
+    "room": "ECS 201",
     "instructor": "Oleson, Alannah",
     "seats": 5,
-    "enrolled": 0,
-    "exam_meeting_dates": "",
-    "exam_time": "",
-    "exam_days": "",
+    "enrolled": 1,
+    "exam_meeting_dates": "17-MAR-2027 to 17-MAR-2027",
+    "exam_time": "12:00PM-1:50PM",
+    "exam_days": "W",
     "exam_room": "",
     "description": "",
     "normalized": {
@@ -2532,7 +2650,7 @@
       },
       "dates": {
         "start": "2027-01-04",
-        "end": "2027-03-19"
+        "end": "2027-03-15"
       }
     },
     "time_start_24": "12:00",
@@ -2542,19 +2660,22 @@
     "days_canonical": "MW",
     "days_list": "M,W",
     "date_start": "2027-01-04",
-    "date_end": "2027-03-19",
+    "date_end": "2027-03-15",
     "gta_eligible": true,
     "crosslisted_crn": "5289,5291",
     "crosslist": "5289",
     "lower_crosslist": false,
     "total_seats": 20,
-    "total_enrollment": 15,
+    "total_enrollment": 16,
     "crosslisted_enrollment": 15,
-    "conflicts": "2638,3234,4884"
+    "conflicts": "2638,3234,4884",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "5222",
@@ -2562,18 +2683,18 @@
     "section": "1",
     "title": "Discrete Structures",
     "course_type": "Lecture",
-    "meeting_dates": "04-JAN-2027 to 19-MAR-2027",
+    "meeting_dates": "04-JAN-2027 to 15-MAR-2027",
     "time": "2:00PM-3:50PM",
     "days": "M,W",
     "hours": "4",
-    "room": "ECS 301",
+    "room": "ECS 400",
     "instructor": "Kraft, Aaron R.",
     "seats": 25,
     "enrolled": 8,
-    "exam_meeting_dates": "",
-    "exam_time": "",
-    "exam_days": "",
-    "exam_room": "",
+    "exam_meeting_dates": "17-MAR-2027 to 17-MAR-2027",
+    "exam_time": "2:00PM-3:50PM",
+    "exam_days": "W",
+    "exam_room": "ECS 400",
     "description": "",
     "normalized": {
       "time": {
@@ -2591,7 +2712,7 @@
       },
       "dates": {
         "start": "2027-01-04",
-        "end": "2027-03-19"
+        "end": "2027-03-15"
       }
     },
     "time_start_24": "14:00",
@@ -2601,19 +2722,22 @@
     "days_canonical": "MW",
     "days_list": "M,W",
     "date_start": "2027-01-04",
-    "date_end": "2027-03-19",
+    "date_end": "2027-03-15",
     "gta_eligible": true,
     "crosslisted_crn": "1318,5222",
     "crosslist": "1318",
     "lower_crosslist": false,
     "total_seats": 40,
-    "total_enrollment": 15,
-    "crosslisted_enrollment": 7,
-    "conflicts": "2827,4870"
+    "total_enrollment": 19,
+    "crosslisted_enrollment": 11,
+    "conflicts": "2827,4870",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3034",
@@ -2628,11 +2752,11 @@
     "room": "ECS 201",
     "instructor": "Kraft, Aaron R.",
     "seats": 17,
-    "enrolled": 5,
-    "exam_meeting_dates": "",
-    "exam_time": "",
-    "exam_days": "",
-    "exam_room": "",
+    "enrolled": 6,
+    "exam_meeting_dates": "18-MAR-2027 to 18-MAR-2027",
+    "exam_time": "4:00PM-5:50PM",
+    "exam_days": "R",
+    "exam_room": "ECS 201",
     "description": "",
     "normalized": {
       "time": {
@@ -2666,13 +2790,16 @@
     "crosslist": "3928",
     "lower_crosslist": false,
     "total_seats": 29,
-    "total_enrollment": 14,
+    "total_enrollment": 15,
     "crosslisted_enrollment": 9,
-    "conflicts": "1952,2455,3489,4378,4379,4869,5148,5237"
+    "conflicts": "1952,2455,3489,4378,4379,5237,5358",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4883",
@@ -2727,11 +2854,14 @@
     "total_seats": 34,
     "total_enrollment": 12,
     "crosslisted_enrollment": 6,
-    "conflicts": "2822,3035,3651"
+    "conflicts": "2822,3035,3651",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4884",
@@ -2746,7 +2876,7 @@
     "room": "ECS 300",
     "instructor": "Hannum, Andrew T.",
     "seats": 8,
-    "enrolled": 2,
+    "enrolled": 4,
     "exam_meeting_dates": "17-MAR-2027 to 17-MAR-2027",
     "exam_time": "12:00PM-1:50PM",
     "exam_days": "W",
@@ -2784,13 +2914,16 @@
     "crosslist": "3234",
     "lower_crosslist": false,
     "total_seats": 37,
-    "total_enrollment": 16,
-    "crosslisted_enrollment": 14,
-    "conflicts": "2638,5289,5291"
+    "total_enrollment": 19,
+    "crosslisted_enrollment": 15,
+    "conflicts": "2638,5289,5291",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2454",
@@ -2804,8 +2937,8 @@
     "hours": "4",
     "room": "",
     "instructor": "Kossek, Wojciech K.",
-    "seats": 25,
-    "enrolled": 25,
+    "seats": 29,
+    "enrolled": 27,
     "exam_meeting_dates": "",
     "exam_time": "",
     "exam_days": "",
@@ -2840,15 +2973,16 @@
     "gta_eligible": true,
     "crosslist": "",
     "lower_crosslist": true,
-    "total_seats": 25,
-    "total_enrollment": 25,
+    "total_seats": 29,
+    "total_enrollment": 27,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2454",
-    "conflicts": "3490,4375,4889"
+    "conflicts": "3490,4375,4889",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2633",
@@ -2863,7 +2997,7 @@
     "room": "",
     "instructor": "",
     "seats": 25,
-    "enrolled": 17,
+    "enrolled": 18,
     "exam_meeting_dates": "",
     "exam_time": "",
     "exam_days": "",
@@ -2899,14 +3033,17 @@
     "crosslist": "",
     "lower_crosslist": true,
     "total_seats": 25,
-    "total_enrollment": 17,
+    "total_enrollment": 18,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2633",
-    "conflicts": "1952,3489,3846,3848"
+    "conflicts": "1952,3489,3846,3848",
+    "gta_review": [
+      "instructor unknown"
+    ]
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4381",
@@ -2921,7 +3058,7 @@
     "room": "",
     "instructor": "Connin, Sean L.",
     "seats": 25,
-    "enrolled": 20,
+    "enrolled": 23,
     "exam_meeting_dates": "",
     "exam_time": "",
     "exam_days": "",
@@ -2957,14 +3094,15 @@
     "crosslist": "",
     "lower_crosslist": true,
     "total_seats": 25,
-    "total_enrollment": 20,
+    "total_enrollment": 23,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4381",
-    "conflicts": "3030,3490,4376"
+    "conflicts": "3030,3490,4376",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2455",
@@ -2979,7 +3117,7 @@
     "room": "ECS 300",
     "instructor": "Durso, Catherine S.",
     "seats": 25,
-    "enrolled": 12,
+    "enrolled": 14,
     "exam_meeting_dates": "",
     "exam_time": "",
     "exam_days": "",
@@ -3016,14 +3154,15 @@
     "crosslist": "",
     "lower_crosslist": true,
     "total_seats": 25,
-    "total_enrollment": 12,
+    "total_enrollment": 14,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2455",
-    "conflicts": "1952,3034,3489,3928,4378,4379,4869,5148,5237"
+    "conflicts": "1952,3034,3489,3928,4378,4379,5237,5358",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3846",
@@ -3038,7 +3177,7 @@
     "room": "ECS 301",
     "instructor": "Petrehn, Sydney M.",
     "seats": 20,
-    "enrolled": 13,
+    "enrolled": 19,
     "exam_meeting_dates": "",
     "exam_time": "",
     "exam_days": "",
@@ -3076,28 +3215,31 @@
     "crosslist": "3848",
     "lower_crosslist": false,
     "total_seats": 40,
-    "total_enrollment": 32,
-    "crosslisted_enrollment": 19,
-    "conflicts": "1952,2633,3489"
+    "total_enrollment": 39,
+    "crosslisted_enrollment": 20,
+    "conflicts": "1952,2633,3489",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "5148",
     "course": "COMP 4705",
     "section": "2",
     "title": "Advanced Topics-Programming",
-    "course_type": "Lecture",
-    "meeting_dates": "04-JAN-2027 to 19-MAR-2027",
-    "time": "5:00PM-6:50PM",
-    "days": "M,W",
+    "course_type": "",
+    "meeting_dates": "",
+    "time": "",
+    "days": "",
     "hours": "4",
     "room": "",
-    "instructor": "Tazi, Faiza",
-    "seats": 20,
-    "enrolled": 3,
+    "instructor": "",
+    "seats": 0,
+    "enrolled": 0,
     "exam_meeting_dates": "",
     "exam_time": "",
     "exam_days": "",
@@ -3105,43 +3247,41 @@
     "description": "",
     "normalized": {
       "time": {
-        "start_24": "17:00",
-        "end_24": "18:50",
-        "start_minutes": 1020,
-        "end_minutes": 1130
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
       },
       "days": {
-        "list": [
-          "M",
-          "W"
-        ],
-        "canonical": "MW"
+        "list": [],
+        "canonical": ""
       },
       "dates": {
-        "start": "2027-01-04",
-        "end": "2027-03-19"
+        "start": "",
+        "end": ""
       }
     },
-    "time_start_24": "17:00",
-    "time_end_24": "18:50",
-    "time_start_minutes": 1020,
-    "time_end_minutes": 1130,
-    "days_canonical": "MW",
-    "days_list": "M,W",
-    "date_start": "2027-01-04",
-    "date_end": "2027-03-19",
-    "gta_eligible": true,
-    "crosslisted_crn": "4869,5148,5237",
-    "crosslist": "4869,5237",
-    "lower_crosslist": false,
-    "total_seats": 65,
-    "total_enrollment": 26,
-    "crosslisted_enrollment": 23,
-    "conflicts": "1952,2455,3034,3489,3928,4378,4379"
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "",
+    "date_end": "",
+    "gta_eligible": false,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 0,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "5148",
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "5237",
@@ -3149,18 +3289,18 @@
     "section": "1",
     "title": "Human-Centered Data Sec & Priv",
     "course_type": "Lecture/Lab",
-    "meeting_dates": "04-JAN-2027 to 19-MAR-2027",
+    "meeting_dates": "04-JAN-2027 to 15-MAR-2027",
     "time": "5:00PM-6:50PM",
     "days": "M,W",
     "hours": "4",
-    "room": "",
+    "room": "ECS 410",
     "instructor": "Tazi, Faiza",
     "seats": 20,
-    "enrolled": 7,
-    "exam_meeting_dates": "",
-    "exam_time": "",
-    "exam_days": "",
-    "exam_room": "",
+    "enrolled": 13,
+    "exam_meeting_dates": "18-MAR-2027 to 18-MAR-2027",
+    "exam_time": "4:00PM-5:50PM",
+    "exam_days": "R",
+    "exam_room": "ECS 410",
     "description": "",
     "normalized": {
       "time": {
@@ -3178,7 +3318,7 @@
       },
       "dates": {
         "start": "2027-01-04",
-        "end": "2027-03-19"
+        "end": "2027-03-15"
       }
     },
     "time_start_24": "17:00",
@@ -3188,19 +3328,22 @@
     "days_canonical": "MW",
     "days_list": "M,W",
     "date_start": "2027-01-04",
-    "date_end": "2027-03-19",
+    "date_end": "2027-03-15",
     "gta_eligible": true,
-    "crosslisted_crn": "4869,5148,5237",
-    "crosslist": "4869,5148",
+    "crosslisted_crn": "5237,5358",
+    "crosslist": "5358",
     "lower_crosslist": false,
-    "total_seats": 65,
-    "total_enrollment": 26,
-    "crosslisted_enrollment": 19,
-    "conflicts": "1952,2455,3034,3489,3928,4378,4379"
+    "total_seats": 35,
+    "total_enrollment": 24,
+    "crosslisted_enrollment": 11,
+    "conflicts": "1952,2455,3034,3489,3928,4378,4379",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2885",
@@ -3252,11 +3395,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2885",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "1468",
@@ -3308,11 +3452,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1468",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2490",
@@ -3364,11 +3509,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2490",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "5231",
@@ -3420,11 +3566,12 @@
     "total_enrollment": 1,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "5231",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "1765",
@@ -3476,11 +3623,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1765",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2014",
@@ -3532,11 +3680,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2014",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2499",
@@ -3588,11 +3737,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2499",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "5199",
@@ -3644,11 +3794,12 @@
     "total_enrollment": 1,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "5199",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "1354",
@@ -3700,11 +3851,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1354",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "1370",
@@ -3756,11 +3908,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1370",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202710",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2336",
@@ -3812,6 +3965,7 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2336",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   }
 ]

@@ -1,7 +1,7 @@
 [
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2641",
@@ -56,11 +56,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2641",
-    "conflicts": "2638,2802,2957,2958,4102"
+    "conflicts": "2638,2802,2957,2958,4102",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3214",
@@ -115,11 +116,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3214",
-    "conflicts": "2961,3193,3650,3651,3654,4107,4108"
+    "conflicts": "2961,3193,3650,3651,3654,4107,4108",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3888",
@@ -174,11 +176,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3888",
-    "conflicts": "3151,3152,3183,3221,3645,3646"
+    "conflicts": "3151,3152,3183,3221,3645,3646",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4102",
@@ -232,11 +235,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4102",
-    "conflicts": "2638,2641,2802,2957,2958"
+    "conflicts": "2638,2641,2802,2957,2958",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4103",
@@ -290,11 +294,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4103",
-    "conflicts": "2671,2973,3647,3648,3875,3876"
+    "conflicts": "2671,2973,3647,3648,3875,3876",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2638",
@@ -349,11 +354,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2638",
-    "conflicts": "2641,2802,2957,2958,4102"
+    "conflicts": "2641,2802,2957,2958,4102",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2639",
@@ -408,11 +414,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2639",
-    "conflicts": "1955"
+    "conflicts": "1955",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2640",
@@ -467,11 +474,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2640",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3151",
@@ -526,11 +534,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3151",
-    "conflicts": "3152,3183,3221,3645,3646,3888"
+    "conflicts": "3152,3183,3221,3645,3646,3888",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2776",
@@ -585,11 +594,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2776",
-    "conflicts": "2749,3129,3141,3142"
+    "conflicts": "2749,3129,3141,3142",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3645",
@@ -644,11 +654,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3645",
-    "conflicts": "3151,3152,3183,3221,3646,3888"
+    "conflicts": "3151,3152,3183,3221,3646,3888",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3646",
@@ -703,11 +714,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3646",
-    "conflicts": "3151,3152,3183,3221,3645,3888"
+    "conflicts": "3151,3152,3183,3221,3645,3888",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3647",
@@ -762,11 +774,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3647",
-    "conflicts": "2671,2973,3648,3875,3876,4103"
+    "conflicts": "2671,2973,3648,3875,3876,4103",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3648",
@@ -821,11 +834,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3648",
-    "conflicts": "2671,2973,3647,3875,3876,4103"
+    "conflicts": "2671,2973,3647,3875,3876,4103",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "1955",
@@ -880,11 +894,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1955",
-    "conflicts": "2639"
+    "conflicts": "2639",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2802",
@@ -939,11 +954,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2802",
-    "conflicts": "2638,2641,2957,2958,4102"
+    "conflicts": "2638,2641,2957,2958,4102",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3129",
@@ -998,11 +1014,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3129",
-    "conflicts": "2749,2776,3141,3142"
+    "conflicts": "2749,2776,3141,3142",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2898",
@@ -1057,11 +1074,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2898",
-    "conflicts": "2654,2655,2779,3072"
+    "conflicts": "2654,2655,2779,3072",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3152",
@@ -1116,11 +1134,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3152",
-    "conflicts": "3151,3183,3221,3645,3646,3888"
+    "conflicts": "3151,3183,3221,3645,3646,3888",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2749",
@@ -1175,11 +1194,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2749",
-    "conflicts": "2776,3129,3141,3142"
+    "conflicts": "2776,3129,3141,3142",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2961",
@@ -1234,11 +1254,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2961",
-    "conflicts": "3193,3214,3650,3651,3654,4107,4108"
+    "conflicts": "3193,3214,3650,3651,3654,4107,4108",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3649",
@@ -1290,11 +1311,14 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3649",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": [
+      "meeting time unknown"
+    ]
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3068",
@@ -1349,11 +1373,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3068",
-    "conflicts": "3650,3651,3652,3654,3655,4107"
+    "conflicts": "3650,3651,3652,3654,3655,4107",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3142",
@@ -1408,11 +1433,14 @@
     "total_seats": 24,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "2749,2776,3129"
+    "conflicts": "2749,2776,3129",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3193",
@@ -1467,11 +1495,14 @@
     "total_seats": 50,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "2961,3214,3650,3651,3654,4107"
+    "conflicts": "2961,3214,3650,3651,3654,4107",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4107",
@@ -1525,11 +1556,14 @@
     "total_seats": 30,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "2961,3068,3193,3214,3650,3651,4108"
+    "conflicts": "2961,3068,3193,3214,3650,3651,4108",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3221",
@@ -1584,11 +1618,14 @@
     "total_seats": 25,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "3151,3152,3645,3646,3888"
+    "conflicts": "3151,3152,3645,3646,3888",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2671",
@@ -1643,11 +1680,14 @@
     "total_seats": 32,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "3647,3648,3875,3876,4103"
+    "conflicts": "3647,3648,3875,3876,4103",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3875",
@@ -1702,11 +1742,14 @@
     "total_seats": 20,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "2671,2973,3647,3648,4103"
+    "conflicts": "2671,2973,3647,3648,4103",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3218",
@@ -1761,11 +1804,14 @@
     "total_seats": 40,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "2182,2558,3653,3891"
+    "conflicts": "2182,2558,3653,3891",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2958",
@@ -1820,11 +1866,14 @@
     "total_seats": 31,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "2638,2641,2802,4102"
+    "conflicts": "2638,2641,2802,4102",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2654",
@@ -1879,11 +1928,14 @@
     "total_seats": 33,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "2182,2558,2779,2898,3072"
+    "conflicts": "2182,2558,2779,2898,3072",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2558",
@@ -1937,11 +1989,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2558",
-    "conflicts": "2654,2655,2779,3218,3219,3653"
+    "conflicts": "2654,2655,2779,3218,3219,3653",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "1984",
@@ -1993,11 +2046,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1984",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2102",
@@ -2049,11 +2103,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2102",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2007",
@@ -2105,11 +2160,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2007",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2109",
@@ -2161,11 +2217,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2109",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2182",
@@ -2219,11 +2276,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2182",
-    "conflicts": "2654,2655,3072,3218,3219,3653,3891"
+    "conflicts": "2654,2655,3072,3218,3219,3653,3891",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2192",
@@ -2275,11 +2333,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2192",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2193",
@@ -2331,11 +2390,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2193",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2826",
@@ -2387,11 +2447,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2826",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2108",
@@ -2443,11 +2504,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2108",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2330",
@@ -2499,11 +2561,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2330",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2104",
@@ -2555,11 +2618,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2104",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2197",
@@ -2611,11 +2675,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2197",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3650",
@@ -2669,11 +2734,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3650",
-    "conflicts": "2961,3068,3193,3214,3651,3654,4107,4108"
+    "conflicts": "2961,3068,3193,3214,3651,3654,4107,4108",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3651",
@@ -2728,11 +2794,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3651",
-    "conflicts": "2961,3068,3193,3214,3650,3654,4107,4108"
+    "conflicts": "2961,3068,3193,3214,3650,3654,4107,4108",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3652",
@@ -2786,11 +2853,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3652",
-    "conflicts": "3068,3655"
+    "conflicts": "3068,3655",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3653",
@@ -2845,11 +2913,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3653",
-    "conflicts": "2182,2558,3218,3219,3891"
+    "conflicts": "2182,2558,3218,3219,3891",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3141",
@@ -2904,11 +2973,14 @@
     "total_seats": 24,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "2749,2776,3129"
+    "conflicts": "2749,2776,3129",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3072",
@@ -2962,11 +3034,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3072",
-    "conflicts": "2182,2654,2655,2898"
+    "conflicts": "2182,2654,2655,2898",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4108",
@@ -3021,11 +3094,14 @@
     "total_seats": 50,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "2961,3214,3650,3651,3654,4107"
+    "conflicts": "2961,3214,3650,3651,3654,4107",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3654",
@@ -3079,11 +3155,14 @@
     "total_seats": 30,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "2961,3068,3193,3214,3650,3651,4108"
+    "conflicts": "2961,3068,3193,3214,3650,3651,4108",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3891",
@@ -3137,11 +3216,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3891",
-    "conflicts": "2182,3218,3219,3653"
+    "conflicts": "2182,3218,3219,3653",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3183",
@@ -3196,11 +3276,14 @@
     "total_seats": 25,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "3151,3152,3645,3646,3888"
+    "conflicts": "3151,3152,3645,3646,3888",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2973",
@@ -3255,11 +3338,14 @@
     "total_seats": 32,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "3647,3648,3875,3876,4103"
+    "conflicts": "3647,3648,3875,3876,4103",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3655",
@@ -3314,11 +3400,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3655",
-    "conflicts": "3068,3652"
+    "conflicts": "3068,3652",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2779",
@@ -3372,11 +3459,12 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2779",
-    "conflicts": "2558,2654,2655,2898"
+    "conflicts": "2558,2654,2655,2898",
+    "gta_review": []
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3876",
@@ -3431,11 +3519,14 @@
     "total_seats": 20,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "2671,2973,3647,3648,4103"
+    "conflicts": "2671,2973,3647,3648,4103",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3219",
@@ -3490,11 +3581,14 @@
     "total_seats": 40,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "2182,2558,3653,3891"
+    "conflicts": "2182,2558,3653,3891",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2957",
@@ -3549,11 +3643,14 @@
     "total_seats": 31,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "2638,2641,2802,4102"
+    "conflicts": "2638,2641,2802,4102",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202770",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2655",
@@ -3608,6 +3705,9 @@
     "total_seats": 33,
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
-    "conflicts": "2182,2558,2779,2898,3072"
+    "conflicts": "2182,2558,2779,2898,3072",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   }
 ]

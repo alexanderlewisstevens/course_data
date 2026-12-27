@@ -53,7 +53,10 @@
     "total_enrollment": 4,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1780",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": [
+      "meeting time unknown"
+    ]
   },
   {
     "term": "202650",
@@ -112,7 +115,8 @@
     "total_enrollment": 12,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1341",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202650",
@@ -170,7 +174,10 @@
     "total_seats": 30,
     "total_enrollment": 11,
     "crosslisted_enrollment": 6,
-    "conflicts": "1347"
+    "conflicts": "1347",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202650",
@@ -229,7 +236,10 @@
     "total_seats": 25,
     "total_enrollment": 18,
     "crosslisted_enrollment": 15,
-    "conflicts": "1344,1346"
+    "conflicts": "1344,1346",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202650",
@@ -285,7 +295,8 @@
     "total_enrollment": 1,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1822",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202650",
@@ -343,7 +354,8 @@
     "total_enrollment": 16,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1342",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202650",
@@ -401,7 +413,10 @@
     "total_seats": 30,
     "total_enrollment": 11,
     "crosslisted_enrollment": 5,
-    "conflicts": "1347"
+    "conflicts": "1347",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202650",
@@ -459,7 +474,10 @@
     "total_enrollment": 10,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1344",
-    "conflicts": "1351,1352"
+    "conflicts": "1351,1352",
+    "gta_review": [
+      "instructor unknown"
+    ]
   },
   {
     "term": "202650",
@@ -517,7 +535,8 @@
     "total_enrollment": 17,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1346",
-    "conflicts": "1351,1352"
+    "conflicts": "1351,1352",
+    "gta_review": []
   },
   {
     "term": "202650",
@@ -576,7 +595,8 @@
     "total_enrollment": 16,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1347",
-    "conflicts": "1343,1804"
+    "conflicts": "1343,1804",
+    "gta_review": []
   },
   {
     "term": "202650",
@@ -635,7 +655,10 @@
     "total_seats": 25,
     "total_enrollment": 18,
     "crosslisted_enrollment": 3,
-    "conflicts": "1344,1346"
+    "conflicts": "1344,1346",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202650",
@@ -691,6 +714,7 @@
     "total_enrollment": 13,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1348",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   }
 ]

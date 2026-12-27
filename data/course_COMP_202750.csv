@@ -1,0 +1,4 @@
+term,college,subject_code,subject_label,crn,course,section,title,course_type,meeting_dates,time,days,hours,room,instructor,seats,enrolled,exam_meeting_dates,exam_time,exam_days,exam_room,description
+202750,EN,COMP,Computer Science,1164,COMP 4421,1,Database Organization & Mgmt I,Online/Distance,12-JUN-2027 to 20-AUG-2027,7:00PM-8:50PM,R,4,,,20,0,,,,,
+202750,EN,COMP,Computer Science,1165,COMP 4432,1,Machine Learning,Online/Distance,12-JUN-2027 to 20-AUG-2027,7:00PM-8:50PM,T,4,,,20,0,,,,,
+202750,EN,COMP,Computer Science,1166,COMP 4433,1,Data Visualization,Lecture,19-JUN-2027 to 20-AUG-2027,5:00PM-6:50PM,"M,W",4,,,30,0,,,,,

@@ -1,5 +1,8 @@
 [
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4690",
     "crn": "4690",
     "course": "COMP 1101",
     "section": "1",
@@ -17,6 +20,9 @@
     "total_enrollment": 29
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "5008",
     "crn": "5008",
     "course": "COMP 1101",
     "section": "2",
@@ -34,6 +40,9 @@
     "total_enrollment": 15
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3023",
     "crn": "3023",
     "course": "COMP 1202",
     "section": "1",
@@ -51,6 +60,9 @@
     "total_enrollment": 20
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3024",
     "crn": "3024",
     "course": "COMP 1202",
     "section": "2",
@@ -68,6 +80,9 @@
     "total_enrollment": 13
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3025",
     "crn": "3025",
     "course": "COMP 1202",
     "section": "4",
@@ -85,6 +100,9 @@
     "total_enrollment": 36
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3026",
     "crn": "3026",
     "course": "COMP 1351",
     "section": "1",
@@ -102,6 +120,9 @@
     "total_enrollment": 20
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3031",
     "crn": "3031",
     "course": "COMP 1352",
     "section": "1",
@@ -119,6 +140,9 @@
     "total_enrollment": 24
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3032",
     "crn": "3032",
     "course": "COMP 1352",
     "section": "3",
@@ -136,6 +160,9 @@
     "total_enrollment": 13
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3033",
     "crn": "3033",
     "course": "COMP 1352",
     "section": "4",
@@ -153,6 +180,9 @@
     "total_enrollment": 5
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3034",
     "crn": "3034",
     "course": "COMP 1352",
     "section": "5",
@@ -170,6 +200,9 @@
     "total_enrollment": 13
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3360",
     "crn": "3360",
     "course": "COMP 2300",
     "section": "1",
@@ -187,6 +220,9 @@
     "total_enrollment": 13
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4285",
     "crn": "4285",
     "course": "COMP 2362",
     "section": "1",
@@ -204,6 +240,9 @@
     "total_enrollment": 36
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2119",
     "crn": "2119",
     "course": "COMP 2370",
     "section": "1",
@@ -221,6 +260,9 @@
     "total_enrollment": 33
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2797",
     "crn": "2797",
     "course": "COMP 2370",
     "section": "2",
@@ -238,6 +280,9 @@
     "total_enrollment": 11
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3325",
     "crn": "3325",
     "course": "COMP 2381",
     "section": "1",
@@ -255,6 +300,11 @@
     "total_enrollment": 14
   },
   {
+    "gta_review": [
+      "meeting time unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3618",
     "crn": "3618",
     "course": "COMP 2701",
     "section": "1",
@@ -272,6 +322,9 @@
     "total_enrollment": 9
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3029",
     "crn": "3029",
     "course": "COMP 3004",
     "section": "1",
@@ -289,6 +342,9 @@
     "total_enrollment": 19
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3901",
     "crn": "3901",
     "course": "COMP 3005",
     "section": "1",
@@ -306,6 +362,9 @@
     "total_enrollment": 18
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2580",
     "crn": "2580",
     "course": "COMP 3006",
     "section": "1",
@@ -323,6 +382,9 @@
     "total_enrollment": 24
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2573",
     "crn": "2573",
     "course": "COMP 3006",
     "section": "101",
@@ -340,6 +402,9 @@
     "total_enrollment": 22
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4984",
     "crn": "4984",
     "course": "COMP 3009",
     "section": "1",
@@ -357,6 +422,9 @@
     "total_enrollment": 8
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "5035",
     "crn": "5035",
     "course": "COMP 3009",
     "section": "101",
@@ -374,6 +442,9 @@
     "total_enrollment": 19
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "1330",
     "crn": "1330",
     "course": "COMP 3200",
     "section": "1",
@@ -391,6 +462,11 @@
     "total_enrollment": 16
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3324,5053",
     "crn": "5053",
     "course": "COMP 3334",
     "section": "1",
@@ -408,6 +484,9 @@
     "total_enrollment": 18
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4996",
     "crn": "4996",
     "course": "COMP 3352",
     "section": "1",
@@ -425,6 +504,11 @@
     "total_enrollment": 24
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4287,5011",
     "crn": "4287",
     "course": "COMP 3372",
     "section": "1",
@@ -442,6 +526,9 @@
     "total_enrollment": 10
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3318",
     "crn": "3318",
     "course": "COMP 3381",
     "section": "1",
@@ -459,6 +546,9 @@
     "total_enrollment": 13
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3824",
     "crn": "3824",
     "course": "COMP 3410",
     "section": "1",
@@ -476,6 +566,11 @@
     "total_enrollment": 35
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2213,5060",
     "crn": "5060",
     "course": "COMP 3441",
     "section": "1",
@@ -493,6 +588,11 @@
     "total_enrollment": 12
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "5009,5010",
     "crn": "5009",
     "course": "COMP 3490",
     "section": "1",
@@ -510,6 +610,9 @@
     "total_enrollment": 10
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4689",
     "crn": "4689",
     "course": "COMP 3701",
     "section": "1",
@@ -527,6 +630,11 @@
     "total_enrollment": 33
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4916,4921",
     "crn": "4921",
     "course": "COMP 3703",
     "section": "1",
@@ -544,6 +652,11 @@
     "total_enrollment": 23
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3952,4289",
     "crn": "3952",
     "course": "COMP 3705",
     "section": "2",
@@ -561,6 +674,9 @@
     "total_enrollment": 34
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4691",
     "crn": "4691",
     "course": "COMP 3705",
     "section": "4",
@@ -578,6 +694,9 @@
     "total_enrollment": 29
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4692",
     "crn": "4692",
     "course": "COMP 3705",
     "section": "6",
@@ -595,6 +714,11 @@
     "total_enrollment": 17
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4693,5144",
     "crn": "4693",
     "course": "COMP 3705",
     "section": "7",
@@ -612,6 +736,9 @@
     "total_enrollment": 29
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4696",
     "crn": "4696",
     "course": "COMP 3705",
     "section": "10",
@@ -629,6 +756,9 @@
     "total_enrollment": 9
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4273",
     "crn": "4273",
     "course": "COMP 3820",
     "section": "1",
@@ -646,6 +776,9 @@
     "total_enrollment": 10
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4274",
     "crn": "4274",
     "course": "COMP 3822",
     "section": "1",
@@ -663,6 +796,9 @@
     "total_enrollment": 8
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2013",
     "crn": "2013",
     "course": "COMP 3832",
     "section": "1",
@@ -680,6 +816,11 @@
     "total_enrollment": 11
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "3324,5053",
     "crn": "3324",
     "course": "COMP 4334",
     "section": "1",
@@ -697,6 +838,9 @@
     "total_enrollment": 18
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2789",
     "crn": "2789",
     "course": "COMP 4334",
     "section": "101",
@@ -714,6 +858,11 @@
     "total_enrollment": 3
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "4287,5011",
     "crn": "5011",
     "course": "COMP 4372",
     "section": "1",
@@ -731,6 +880,9 @@
     "total_enrollment": 10
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2790",
     "crn": "2790",
     "course": "COMP 4432",
     "section": "101",
@@ -748,6 +900,9 @@
     "total_enrollment": 13
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2791",
     "crn": "2791",
     "course": "COMP 4433",
     "section": "101",
@@ -765,6 +920,11 @@
     "total_enrollment": 12
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "2213,5060",
     "crn": "2213",
     "course": "COMP 4441",
     "section": "1",
@@ -782,6 +942,9 @@
     "total_enrollment": 12
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2578",
     "crn": "2578",
     "course": "COMP 4441",
     "section": "101",
@@ -799,6 +962,9 @@
     "total_enrollment": 23
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2794",
     "crn": "2794",
     "course": "COMP 4449",
     "section": "101",
@@ -816,6 +982,11 @@
     "total_enrollment": 7
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "5009,5010",
     "crn": "5010",
     "course": "COMP 4490",
     "section": "1",
@@ -833,6 +1004,9 @@
     "total_enrollment": 10
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "5061",
     "crn": "5061",
     "course": "COMP 4520",
     "section": "1",
@@ -850,6 +1024,9 @@
     "total_enrollment": 8
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3334",
     "crn": "3334",
     "course": "COMP 4531",
     "section": "101",
@@ -867,6 +1044,9 @@
     "total_enrollment": 16
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2579",
     "crn": "2579",
     "course": "COMP 4581",
     "section": "101",
@@ -884,6 +1064,11 @@
     "total_enrollment": 5
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "4916,4921",
     "crn": "4916",
     "course": "COMP 4703",
     "section": "1",
@@ -901,6 +1086,11 @@
     "total_enrollment": 23
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "3952,4289",
     "crn": "4289",
     "course": "COMP 4705",
     "section": "3",

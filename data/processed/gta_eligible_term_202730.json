@@ -1,5 +1,8 @@
 [
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4396",
     "crn": "4396",
     "course": "COMP 1113",
     "section": "1",
@@ -17,6 +20,9 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4397",
     "crn": "4397",
     "course": "COMP 1113",
     "section": "2",
@@ -26,7 +32,7 @@
     "time": "12:00PM-1:50PM",
     "days": "R",
     "hours": "0",
-    "room": "",
+    "room": "ECS 334",
     "instructor": "Hannum, Andrew T.",
     "seats": 16,
     "enrolled": 0,
@@ -34,6 +40,9 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4398",
     "crn": "4398",
     "course": "COMP 1113",
     "section": "3",
@@ -43,7 +52,7 @@
     "time": "2:00PM-3:50PM",
     "days": "R",
     "hours": "0",
-    "room": "",
+    "room": "ECS 334",
     "instructor": "Hannum, Andrew T.",
     "seats": 16,
     "enrolled": 0,
@@ -51,6 +60,9 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2883",
     "crn": "2883",
     "course": "COMP 1203",
     "section": "1",
@@ -68,6 +80,9 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2884",
     "crn": "2884",
     "course": "COMP 1203",
     "section": "2",
@@ -85,6 +100,9 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2885",
     "crn": "2885",
     "course": "COMP 1352",
     "section": "1",
@@ -102,6 +120,9 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2886",
     "crn": "2886",
     "course": "COMP 1353",
     "section": "1",
@@ -119,6 +140,9 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2887",
     "crn": "2887",
     "course": "COMP 1353",
     "section": "2",
@@ -136,6 +160,9 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3168",
     "crn": "3168",
     "course": "COMP 2361",
     "section": "1",
@@ -153,6 +180,9 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3169",
     "crn": "3169",
     "course": "COMP 2361",
     "section": "2",
@@ -170,14 +200,17 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3706",
     "crn": "3706",
     "course": "COMP 2362",
     "section": "1",
     "title": "Systems II",
     "course_type": "Lecture",
     "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
-    "time": "",
-    "days": "",
+    "time": "12:00PM-1:50PM",
+    "days": "M,W",
     "hours": "4",
     "room": "",
     "instructor": "Stevenson, Daniel E.",
@@ -187,6 +220,11 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "meeting time unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4406",
     "crn": "4406",
     "course": "COMP 2401",
     "section": "1",
@@ -204,6 +242,11 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "instructor unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3524",
     "crn": "3524",
     "course": "COMP 3100",
     "section": "1",
@@ -221,6 +264,11 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2160,4407",
     "crn": "2160",
     "course": "COMP 3351",
     "section": "1",
@@ -228,16 +276,21 @@
     "course_type": "Lecture",
     "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
     "time": "10:00AM-11:50AM",
-    "days": "T,R",
+    "days": "M,W",
     "hours": "4",
     "room": "",
     "instructor": "Stevenson, Daniel E.",
-    "seats": 36,
+    "seats": 30,
     "enrolled": 0,
     "crosslisted_enrollment": 0,
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2639,4399",
     "crn": "2639",
     "course": "COMP 3356",
     "section": "1",
@@ -249,12 +302,17 @@
     "hours": "4",
     "room": "",
     "instructor": "Petrehn, Sydney M.",
-    "seats": 25,
+    "seats": 12,
     "enrolled": 0,
     "crosslisted_enrollment": 0,
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "1278,4400",
     "crn": "1278",
     "course": "COMP 3371",
     "section": "1",
@@ -262,16 +320,19 @@
     "course_type": "Lecture",
     "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
     "time": "10:00AM-11:50AM",
-    "days": "M,W",
+    "days": "T,R",
     "hours": "4",
     "room": "",
     "instructor": "Albow, Mohammed M.",
-    "seats": 32,
+    "seats": 20,
     "enrolled": 0,
     "crosslisted_enrollment": 0,
     "total_enrollment": 0
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3541",
     "crn": "3541",
     "course": "COMP 3382",
     "section": "2",
@@ -289,6 +350,33 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "instructor unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4408",
+    "crn": "4408",
+    "course": "COMP 3384",
+    "section": "1",
+    "title": "Secure Software Engineering",
+    "course_type": "Lecture/Lab",
+    "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
+    "time": "7:00PM-8:50PM",
+    "days": "T,R",
+    "hours": "4",
+    "room": "",
+    "instructor": "",
+    "seats": 15,
+    "enrolled": 0,
+    "crosslisted_enrollment": 0,
+    "total_enrollment": 0
+  },
+  {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3525,4410",
     "crn": "3525",
     "course": "COMP 3411",
     "section": "1",
@@ -306,6 +394,9 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2454",
     "crn": "2454",
     "course": "COMP 3421",
     "section": "1",
@@ -323,6 +414,11 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "instructor unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3704",
     "crn": "3704",
     "course": "COMP 3490",
     "section": "1",
@@ -334,12 +430,17 @@
     "hours": "4",
     "room": "",
     "instructor": "",
-    "seats": 30,
+    "seats": 25,
     "enrolled": 0,
     "crosslisted_enrollment": 0,
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4012,4013",
     "crn": "4012",
     "course": "COMP 3620",
     "section": "1",
@@ -347,7 +448,7 @@
     "course_type": "Lecture",
     "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
     "time": "2:00PM-3:50PM",
-    "days": "T,R",
+    "days": "M,W",
     "hours": "4",
     "room": "",
     "instructor": "Stevenson, Daniel E.",
@@ -357,6 +458,11 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4417,4418",
     "crn": "4417",
     "course": "COMP 3701",
     "section": "1",
@@ -374,14 +480,17 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4411",
     "crn": "4411",
     "course": "COMP 3705",
     "section": "1",
     "title": "Topics in Computer Science",
     "course_type": "Lecture",
     "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
-    "time": "10:00AM-11:50AM",
-    "days": "M,W",
+    "time": "12:00PM-1:50PM",
+    "days": "T,R",
     "hours": "4",
     "room": "",
     "instructor": "Durso, Catherine S.",
@@ -391,23 +500,11 @@
     "total_enrollment": 0
   },
   {
-    "crn": "2893",
-    "course": "COMP 3705",
-    "section": "2",
-    "title": "Topics in Computer Science",
-    "course_type": "Lecture",
-    "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
-    "time": "10:00AM-11:50AM",
-    "days": "M,W",
-    "hours": "4",
-    "room": "",
-    "instructor": "",
-    "seats": 20,
-    "enrolled": 0,
-    "crosslisted_enrollment": 0,
-    "total_enrollment": 0
-  },
-  {
+    "gta_review": [
+      "instructor unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2161",
     "crn": "2161",
     "course": "COMP 3722",
     "section": "1",
@@ -425,6 +522,11 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2638,2643",
     "crn": "2643",
     "course": "COMP 3723",
     "section": "1",
@@ -436,12 +538,17 @@
     "hours": "4",
     "room": "",
     "instructor": "Evans, Nathan S.",
-    "seats": 26,
+    "seats": 25,
     "enrolled": 0,
     "crosslisted_enrollment": 0,
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2624,4425",
     "crn": "2624",
     "course": "COMP 3801",
     "section": "1",
@@ -459,9 +566,14 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "instructor unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3512",
     "crn": "3512",
     "course": "COMP 3821",
-    "section": "0",
+    "section": "1",
     "title": "Game Programming I",
     "course_type": "Lecture",
     "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
@@ -476,6 +588,9 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2005",
     "crn": "2005",
     "course": "COMP 3833",
     "section": "1",
@@ -493,6 +608,9 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4403",
     "crn": "4403",
     "course": "COMP 4006",
     "section": "1",
@@ -510,6 +628,9 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4404",
     "crn": "4404",
     "course": "COMP 4006",
     "section": "2",
@@ -527,6 +648,11 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "instructor unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2626",
     "crn": "2626",
     "course": "COMP 4334",
     "section": "101",
@@ -544,6 +670,11 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "2160,4407",
     "crn": "4407",
     "course": "COMP 4351",
     "section": "1",
@@ -551,7 +682,7 @@
     "course_type": "Lecture",
     "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
     "time": "10:00AM-11:50AM",
-    "days": "T,R",
+    "days": "M,W",
     "hours": "4",
     "room": "",
     "instructor": "Stevenson, Daniel E.",
@@ -561,6 +692,33 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "2639,4399",
+    "crn": "4399",
+    "course": "COMP 4356",
+    "section": "1",
+    "title": "Introductory C/C++ Programming",
+    "course_type": "Lecture",
+    "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
+    "time": "7:00PM-8:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Petrehn, Sydney M.",
+    "seats": 20,
+    "enrolled": 0,
+    "crosslisted_enrollment": 0,
+    "total_enrollment": 0
+  },
+  {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "1278,4400",
     "crn": "4400",
     "course": "COMP 4371",
     "section": "1",
@@ -568,7 +726,7 @@
     "course_type": "Lecture",
     "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
     "time": "10:00AM-11:50AM",
-    "days": "M,W",
+    "days": "T,R",
     "hours": "4",
     "room": "",
     "instructor": "Albow, Mohammed M.",
@@ -578,6 +736,11 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "instructor unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2321",
     "crn": "2321",
     "course": "COMP 4384",
     "section": "2",
@@ -589,12 +752,39 @@
     "hours": "4",
     "room": "",
     "instructor": "",
-    "seats": 24,
+    "seats": 20,
     "enrolled": 0,
     "crosslisted_enrollment": 0,
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "3525,4410",
+    "crn": "4410",
+    "course": "COMP 4411",
+    "section": "1",
+    "title": "Web Programming II",
+    "course_type": "Lecture",
+    "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
+    "time": "10:00AM-11:50AM",
+    "days": "T,R",
+    "hours": "4",
+    "room": "",
+    "instructor": "Kraft, Aaron R.",
+    "seats": 8,
+    "enrolled": 0,
+    "crosslisted_enrollment": 0,
+    "total_enrollment": 0
+  },
+  {
+    "gta_review": [
+      "instructor unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2627",
     "crn": "2627",
     "course": "COMP 4432",
     "section": "101",
@@ -612,23 +802,11 @@
     "total_enrollment": 0
   },
   {
-    "crn": "3206",
-    "course": "COMP 4433",
-    "section": "1",
-    "title": "Data Visualization",
-    "course_type": "Lecture",
-    "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
-    "time": "7:00PM-8:50PM",
-    "days": "T,R",
-    "hours": "4",
-    "room": "",
-    "instructor": "",
-    "seats": 30,
-    "enrolled": 0,
-    "crosslisted_enrollment": 0,
-    "total_enrollment": 0
-  },
-  {
+    "gta_review": [
+      "instructor unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2628",
     "crn": "2628",
     "course": "COMP 4433",
     "section": "101",
@@ -646,6 +824,9 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2455",
     "crn": "2455",
     "course": "COMP 4441",
     "section": "101",
@@ -663,6 +844,9 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4405",
     "crn": "4405",
     "course": "COMP 4451",
     "section": "1",
@@ -680,6 +864,11 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "instructor unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3705",
     "crn": "3705",
     "course": "COMP 4490",
     "section": "1",
@@ -691,12 +880,17 @@
     "hours": "4",
     "room": "",
     "instructor": "",
-    "seats": 10,
+    "seats": 5,
     "enrolled": 0,
     "crosslisted_enrollment": 0,
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "instructor unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3207",
     "crn": "3207",
     "course": "COMP 4531",
     "section": "1",
@@ -714,6 +908,11 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "instructor unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3205",
     "crn": "3205",
     "course": "COMP 4531",
     "section": "101",
@@ -731,6 +930,11 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "instructor unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2457",
     "crn": "2457",
     "course": "COMP 4581",
     "section": "101",
@@ -748,6 +952,11 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "4012,4013",
     "crn": "4013",
     "course": "COMP 4620",
     "section": "1",
@@ -755,7 +964,7 @@
     "course_type": "Lecture",
     "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
     "time": "2:00PM-3:50PM",
-    "days": "T,R",
+    "days": "M,W",
     "hours": "4",
     "room": "",
     "instructor": "Stevenson, Daniel E.",
@@ -765,6 +974,11 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "4417,4418",
     "crn": "4418",
     "course": "COMP 4701",
     "section": "1",
@@ -782,31 +996,17 @@
     "total_enrollment": 0
   },
   {
-    "crn": "2890",
-    "course": "COMP 4705",
-    "section": "1",
-    "title": "Advanced Topics-Programming",
-    "course_type": "Lecture",
-    "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
-    "time": "10:00AM-11:50AM",
-    "days": "M,W",
-    "hours": "4",
-    "room": "",
-    "instructor": "",
-    "seats": 10,
-    "enrolled": 0,
-    "crosslisted_enrollment": 0,
-    "total_enrollment": 0
-  },
-  {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4412",
     "crn": "4412",
     "course": "COMP 4705",
     "section": "2",
     "title": "Advanced Topics-Programming",
     "course_type": "Lecture",
     "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
-    "time": "10:00AM-11:50AM",
-    "days": "M,W",
+    "time": "2:00PM-3:50PM",
+    "days": "T,R",
     "hours": "4",
     "room": "",
     "instructor": "Durso, Catherine S.",
@@ -816,6 +1016,11 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "instructor unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2050",
     "crn": "2050",
     "course": "COMP 4722",
     "section": "1",
@@ -833,6 +1038,11 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "2638,2643",
     "crn": "2638",
     "course": "COMP 4723",
     "section": "1",
@@ -850,6 +1060,11 @@
     "total_enrollment": 0
   },
   {
+    "gta_review": [
+      "meeting time unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2502",
     "crn": "2502",
     "course": "COMP 4799",
     "section": "1",
@@ -862,6 +1077,28 @@
     "room": "",
     "instructor": "Evans, Nathan S.",
     "seats": 2,
+    "enrolled": 0,
+    "crosslisted_enrollment": 0,
+    "total_enrollment": 0
+  },
+  {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "2624,4425",
+    "crn": "4425",
+    "course": "COMP 4801",
+    "section": "1",
+    "title": "Intro to Computer Graphics",
+    "course_type": "Lecture",
+    "meeting_dates": "29-MAR-2027 to 10-JUN-2027",
+    "time": "4:00PM-5:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Stevenson, Daniel E.",
+    "seats": 5,
     "enrolled": 0,
     "crosslisted_enrollment": 0,
     "total_enrollment": 0

@@ -1,5 +1,10 @@
 [
   {
+    "gta_review": [
+      "meeting time unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "1780",
     "crn": "1780",
     "course": "COMP 1101",
     "section": "1",
@@ -17,6 +22,9 @@
     "total_enrollment": 4
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "1341",
     "crn": "1341",
     "course": "COMP 3421",
     "section": "1",
@@ -34,6 +42,11 @@
     "total_enrollment": 12
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "1343,1804",
     "crn": "1804",
     "course": "COMP 3433",
     "section": "1",
@@ -51,6 +64,11 @@
     "total_enrollment": 11
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "1351,1352",
     "crn": "1352",
     "course": "COMP 3704",
     "section": "1",
@@ -68,6 +86,9 @@
     "total_enrollment": 18
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "1342",
     "crn": "1342",
     "course": "COMP 4432",
     "section": "1",
@@ -85,6 +106,11 @@
     "total_enrollment": 16
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "1343,1804",
     "crn": "1343",
     "course": "COMP 4433",
     "section": "1",
@@ -102,6 +128,11 @@
     "total_enrollment": 11
   },
   {
+    "gta_review": [
+      "instructor unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "1344",
     "crn": "1344",
     "course": "COMP 4442",
     "section": "1",
@@ -119,6 +150,9 @@
     "total_enrollment": 10
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "1346",
     "crn": "1346",
     "course": "COMP 4450",
     "section": "1",
@@ -136,6 +170,9 @@
     "total_enrollment": 17
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "1347",
     "crn": "1347",
     "course": "COMP 4455",
     "section": "1",
@@ -153,6 +190,11 @@
     "total_enrollment": 16
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "1351,1352",
     "crn": "1351",
     "course": "COMP 4704",
     "section": "1",

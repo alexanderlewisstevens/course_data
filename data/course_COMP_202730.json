@@ -1,7 +1,7 @@
 [
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "1555",
@@ -25,7 +25,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2942",
@@ -49,7 +49,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4396",
@@ -73,7 +73,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4397",
@@ -85,7 +85,7 @@
     "time": "12:00PM-1:50PM",
     "days": "R",
     "hours": "0",
-    "room": "",
+    "room": "ECS 334",
     "instructor": "Hannum, Andrew T.",
     "seats": "16",
     "enrolled": "0",
@@ -97,7 +97,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4398",
@@ -109,7 +109,7 @@
     "time": "2:00PM-3:50PM",
     "days": "R",
     "hours": "0",
-    "room": "",
+    "room": "ECS 334",
     "instructor": "Hannum, Andrew T.",
     "seats": "16",
     "enrolled": "0",
@@ -121,7 +121,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2883",
@@ -145,7 +145,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2884",
@@ -169,7 +169,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2885",
@@ -193,7 +193,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2886",
@@ -217,7 +217,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2887",
@@ -241,7 +241,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3168",
@@ -265,7 +265,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3169",
@@ -289,7 +289,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3706",
@@ -313,7 +313,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3523",
@@ -337,7 +337,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4406",
@@ -361,7 +361,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3524",
@@ -385,7 +385,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2160",
@@ -409,7 +409,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2639",
@@ -433,7 +433,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "1278",
@@ -457,7 +457,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3541",
@@ -481,7 +481,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4408",
@@ -505,7 +505,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3525",
@@ -529,7 +529,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2454",
@@ -553,7 +553,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3704",
@@ -577,7 +577,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4012",
@@ -601,7 +601,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4417",
@@ -625,7 +625,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4411",
@@ -649,7 +649,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2161",
@@ -673,7 +673,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2643",
@@ -697,7 +697,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2624",
@@ -721,7 +721,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3512",
@@ -745,7 +745,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2005",
@@ -769,7 +769,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2207",
@@ -793,7 +793,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2214",
@@ -817,7 +817,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2340",
@@ -841,7 +841,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2086",
@@ -865,7 +865,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2483",
@@ -889,7 +889,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2341",
@@ -913,7 +913,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2077",
@@ -937,7 +937,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4403",
@@ -961,7 +961,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4404",
@@ -985,7 +985,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4424",
@@ -1009,7 +1009,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2626",
@@ -1033,7 +1033,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4407",
@@ -1057,7 +1057,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4399",
@@ -1081,7 +1081,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4400",
@@ -1105,7 +1105,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2321",
@@ -1129,7 +1129,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4410",
@@ -1153,7 +1153,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2627",
@@ -1177,7 +1177,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2628",
@@ -1201,7 +1201,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2455",
@@ -1225,7 +1225,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4405",
@@ -1249,7 +1249,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3705",
@@ -1273,7 +1273,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3207",
@@ -1297,7 +1297,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "3205",
@@ -1321,7 +1321,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2457",
@@ -1345,7 +1345,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4013",
@@ -1369,7 +1369,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4418",
@@ -1393,7 +1393,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4412",
@@ -1417,7 +1417,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2050",
@@ -1441,7 +1441,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2638",
@@ -1465,7 +1465,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "2502",
@@ -1489,7 +1489,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "4425",
@@ -1513,7 +1513,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "1326",
@@ -1537,7 +1537,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "1348",
@@ -1561,7 +1561,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "1354",
@@ -1585,7 +1585,7 @@
   },
   {
     "term": "202730",
-    "college": "ALL",
+    "college": "EN",
     "subject_code": "COMP",
     "subject_label": "Computer Science",
     "crn": "1327",

@@ -1,5 +1,8 @@
 [
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3651",
     "crn": "3651",
     "course": "COMP 1101",
     "section": "1",
@@ -11,12 +14,15 @@
     "hours": "4",
     "room": "ECS 200",
     "instructor": "Gao, Sky T.",
-    "seats": 30,
-    "enrolled": 30,
+    "seats": 32,
+    "enrolled": 32,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 30
+    "total_enrollment": 32
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4870",
     "crn": "4870",
     "course": "COMP 1112",
     "section": "1",
@@ -29,45 +35,54 @@
     "room": "ECS 200",
     "instructor": "Hannum, Andrew T.",
     "seats": 32,
-    "enrolled": 27,
+    "enrolled": 30,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 27
+    "total_enrollment": 30
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "5076",
     "crn": "5076",
     "course": "COMP 1112",
     "section": "4",
     "title": "Electronics for the Arts 2",
     "course_type": "Lab",
-    "meeting_dates": "04-JAN-2027 to 19-MAR-2027",
+    "meeting_dates": "04-JAN-2027 to 15-MAR-2027",
     "time": "12:00PM-1:50PM",
     "days": "R",
     "hours": "0",
     "room": "ECS 334",
     "instructor": "Hannum, Andrew T.",
     "seats": 16,
-    "enrolled": 14,
+    "enrolled": 15,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 14
+    "total_enrollment": 15
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "5077",
     "crn": "5077",
     "course": "COMP 1112",
     "section": "5",
     "title": "Electronics for the Arts 2",
     "course_type": "Lab",
-    "meeting_dates": "04-JAN-2027 to 19-MAR-2027",
+    "meeting_dates": "04-JAN-2027 to 15-MAR-2027",
     "time": "2:00PM-3:50PM",
     "days": "R",
     "hours": "0",
     "room": "ECS 334",
     "instructor": "Hannum, Andrew T.",
     "seats": 16,
-    "enrolled": 13,
+    "enrolled": 15,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 13
+    "total_enrollment": 15
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2819",
     "crn": "2819",
     "course": "COMP 1202",
     "section": "1",
@@ -85,6 +100,9 @@
     "total_enrollment": 30
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2820",
     "crn": "2820",
     "course": "COMP 1202",
     "section": "2",
@@ -97,11 +115,14 @@
     "room": "ECS 201",
     "instructor": "Hu, Andrew J.",
     "seats": 30,
-    "enrolled": 29,
+    "enrolled": 30,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 29
+    "total_enrollment": 30
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2822",
     "crn": "2822",
     "course": "COMP 1351",
     "section": "1",
@@ -114,11 +135,14 @@
     "room": "ECS 401",
     "instructor": "Sinclair, Jordan",
     "seats": 27,
-    "enrolled": 14,
+    "enrolled": 15,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 14
+    "total_enrollment": 15
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2824",
     "crn": "2824",
     "course": "COMP 1352",
     "section": "1",
@@ -136,6 +160,9 @@
     "total_enrollment": 13
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2827",
     "crn": "2827",
     "course": "COMP 1352",
     "section": "5",
@@ -153,6 +180,9 @@
     "total_enrollment": 30
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3062",
     "crn": "3062",
     "course": "COMP 2300",
     "section": "1",
@@ -170,6 +200,9 @@
     "total_enrollment": 13
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2049",
     "crn": "2049",
     "course": "COMP 2370",
     "section": "1",
@@ -187,6 +220,9 @@
     "total_enrollment": 17
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2638",
     "crn": "2638",
     "course": "COMP 2370",
     "section": "2",
@@ -199,11 +235,14 @@
     "room": "ECS 301",
     "instructor": "Albow, Mohammed M.",
     "seats": 35,
-    "enrolled": 15,
+    "enrolled": 16,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 15
+    "total_enrollment": 16
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3035",
     "crn": "3035",
     "course": "COMP 2381",
     "section": "1",
@@ -221,6 +260,11 @@
     "total_enrollment": 6
   },
   {
+    "gta_review": [
+      "meeting time unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4374",
     "crn": "4374",
     "course": "COMP 2401",
     "section": "1",
@@ -233,28 +277,38 @@
     "room": "",
     "instructor": "Rutherford, Matthew J.",
     "seats": 50,
-    "enrolled": 6,
+    "enrolled": 5,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 6
+    "total_enrollment": 5
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "5289,5291",
     "crn": "5289",
     "course": "COMP 3101",
     "section": "1",
     "title": "User Experience Design Methods",
     "course_type": "Lecture",
-    "meeting_dates": "04-JAN-2027 to 19-MAR-2027",
+    "meeting_dates": "04-JAN-2027 to 15-MAR-2027",
     "time": "12:00PM-1:50PM",
     "days": "M,W",
     "hours": "4",
-    "room": "",
+    "room": "ECS 201",
     "instructor": "Oleson, Alannah",
     "seats": 15,
     "enrolled": 15,
-    "crosslisted_enrollment": 0,
-    "total_enrollment": 15
+    "crosslisted_enrollment": 1,
+    "total_enrollment": 16
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "1318,5222",
     "crn": "1318",
     "course": "COMP 3200",
     "section": "1",
@@ -267,11 +321,16 @@
     "room": "ECS 400",
     "instructor": "Kraft, Aaron R.",
     "seats": 15,
-    "enrolled": 7,
+    "enrolled": 11,
     "crosslisted_enrollment": 8,
-    "total_enrollment": 15
+    "total_enrollment": 19
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3034,3928",
     "crn": "3928",
     "course": "COMP 3334",
     "section": "1",
@@ -285,10 +344,15 @@
     "instructor": "Kraft, Aaron R.",
     "seats": 12,
     "enrolled": 9,
-    "crosslisted_enrollment": 5,
-    "total_enrollment": 14
+    "crosslisted_enrollment": 6,
+    "total_enrollment": 15
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3881,4883",
     "crn": "3881",
     "course": "COMP 3352",
     "section": "1",
@@ -306,6 +370,9 @@
     "total_enrollment": 12
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3030",
     "crn": "3030",
     "course": "COMP 3381",
     "section": "1",
@@ -323,6 +390,11 @@
     "total_enrollment": 12
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3234,4884",
     "crn": "3234",
     "course": "COMP 3410",
     "section": "1",
@@ -335,11 +407,16 @@
     "room": "ECS 300",
     "instructor": "Hannum, Andrew T.",
     "seats": 29,
-    "enrolled": 14,
-    "crosslisted_enrollment": 2,
-    "total_enrollment": 16
+    "enrolled": 15,
+    "crosslisted_enrollment": 4,
+    "total_enrollment": 19
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3846,3848",
     "crn": "3848",
     "course": "COMP 3703",
     "section": "1",
@@ -352,28 +429,36 @@
     "room": "ECS 301",
     "instructor": "Petrehn, Sydney M.",
     "seats": 20,
-    "enrolled": 19,
-    "crosslisted_enrollment": 13,
-    "total_enrollment": 32
+    "enrolled": 20,
+    "crosslisted_enrollment": 19,
+    "total_enrollment": 39
   },
   {
-    "crn": "4869",
-    "course": "COMP 3705",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "5237,5358",
+    "crn": "5358",
+    "course": "COMP 3732",
     "section": "1",
-    "title": "Topics in Computer Science",
+    "title": "Human-Centered Data Sec & Priv",
     "course_type": "Lecture",
     "meeting_dates": "04-JAN-2027 to 15-MAR-2027",
     "time": "5:00PM-6:50PM",
     "days": "M,W",
     "hours": "4",
-    "room": "ECS 400",
+    "room": "ECS 410",
     "instructor": "Tazi, Faiza",
-    "seats": 25,
-    "enrolled": 16,
-    "crosslisted_enrollment": 10,
-    "total_enrollment": 26
+    "seats": 15,
+    "enrolled": 11,
+    "crosslisted_enrollment": 13,
+    "total_enrollment": 24
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3489",
     "crn": "3489",
     "course": "COMP 3820",
     "section": "1",
@@ -383,7 +468,7 @@
     "time": "6:00PM-7:50PM",
     "days": "M,W",
     "hours": "4",
-    "room": "ECS",
+    "room": "ECS 400",
     "instructor": "Dunagan, Ryan A.",
     "seats": 20,
     "enrolled": 11,
@@ -391,6 +476,9 @@
     "total_enrollment": 11
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "3490",
     "crn": "3490",
     "course": "COMP 3822",
     "section": "1",
@@ -408,6 +496,9 @@
     "total_enrollment": 5
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "1952",
     "crn": "1952",
     "course": "COMP 3832",
     "section": "1",
@@ -425,6 +516,9 @@
     "total_enrollment": 8
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4889",
     "crn": "4889",
     "course": "COMP 4004",
     "section": "1",
@@ -437,11 +531,14 @@
     "room": "ECS 201",
     "instructor": "Stevens, Alexander L.",
     "seats": 30,
-    "enrolled": 9,
+    "enrolled": 12,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 9
+    "total_enrollment": 12
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4375",
     "crn": "4375",
     "course": "COMP 4005",
     "section": "1",
@@ -454,11 +551,14 @@
     "room": "",
     "instructor": "Sinclair, Jordan",
     "seats": 25,
-    "enrolled": 9,
+    "enrolled": 11,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 9
+    "total_enrollment": 11
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4376",
     "crn": "4376",
     "course": "COMP 4006",
     "section": "1",
@@ -471,11 +571,14 @@
     "room": "ECS 400",
     "instructor": "Gao, Sky T.",
     "seats": 30,
-    "enrolled": 20,
+    "enrolled": 24,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 20
+    "total_enrollment": 24
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4944",
     "crn": "4944",
     "course": "COMP 4006",
     "section": "2",
@@ -488,11 +591,14 @@
     "room": "",
     "instructor": "Connin, Sean L.",
     "seats": 25,
-    "enrolled": 16,
+    "enrolled": 18,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 16
+    "total_enrollment": 18
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4378",
     "crn": "4378",
     "course": "COMP 4009",
     "section": "1",
@@ -505,11 +611,14 @@
     "room": "",
     "instructor": "Sawle, Paul L.",
     "seats": 25,
-    "enrolled": 7,
+    "enrolled": 11,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 7
+    "total_enrollment": 11
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4379",
     "crn": "4379",
     "course": "COMP 4009",
     "section": "2",
@@ -522,45 +631,60 @@
     "room": "ECS 200",
     "instructor": "Kossek, Wojciech K.",
     "seats": 30,
-    "enrolled": 5,
+    "enrolled": 7,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 5
+    "total_enrollment": 7
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "5289,5291",
     "crn": "5291",
     "course": "COMP 4101",
     "section": "1",
     "title": "UX Design Methods",
     "course_type": "Lecture",
-    "meeting_dates": "04-JAN-2027 to 19-MAR-2027",
+    "meeting_dates": "04-JAN-2027 to 15-MAR-2027",
     "time": "12:00PM-1:50PM",
     "days": "M,W",
     "hours": "4",
-    "room": "",
+    "room": "ECS 201",
     "instructor": "Oleson, Alannah",
     "seats": 5,
-    "enrolled": 0,
+    "enrolled": 1,
     "crosslisted_enrollment": 15,
-    "total_enrollment": 15
+    "total_enrollment": 16
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "1318,5222",
     "crn": "5222",
     "course": "COMP 4200",
     "section": "1",
     "title": "Discrete Structures",
     "course_type": "Lecture",
-    "meeting_dates": "04-JAN-2027 to 19-MAR-2027",
+    "meeting_dates": "04-JAN-2027 to 15-MAR-2027",
     "time": "2:00PM-3:50PM",
     "days": "M,W",
     "hours": "4",
-    "room": "ECS 301",
+    "room": "ECS 400",
     "instructor": "Kraft, Aaron R.",
     "seats": 25,
     "enrolled": 8,
-    "crosslisted_enrollment": 7,
-    "total_enrollment": 15
+    "crosslisted_enrollment": 11,
+    "total_enrollment": 19
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "3034,3928",
     "crn": "3034",
     "course": "COMP 4334",
     "section": "1",
@@ -573,11 +697,16 @@
     "room": "ECS 201",
     "instructor": "Kraft, Aaron R.",
     "seats": 17,
-    "enrolled": 5,
+    "enrolled": 6,
     "crosslisted_enrollment": 9,
-    "total_enrollment": 14
+    "total_enrollment": 15
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "3881,4883",
     "crn": "4883",
     "course": "COMP 4352",
     "section": "1",
@@ -595,6 +724,11 @@
     "total_enrollment": 12
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "3234,4884",
     "crn": "4884",
     "course": "COMP 4410",
     "section": "1",
@@ -607,11 +741,14 @@
     "room": "ECS 300",
     "instructor": "Hannum, Andrew T.",
     "seats": 8,
-    "enrolled": 2,
-    "crosslisted_enrollment": 14,
-    "total_enrollment": 16
+    "enrolled": 4,
+    "crosslisted_enrollment": 15,
+    "total_enrollment": 19
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2454",
     "crn": "2454",
     "course": "COMP 4441",
     "section": "101",
@@ -623,12 +760,17 @@
     "hours": "4",
     "room": "",
     "instructor": "Kossek, Wojciech K.",
-    "seats": 25,
-    "enrolled": 25,
+    "seats": 29,
+    "enrolled": 27,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 25
+    "total_enrollment": 27
   },
   {
+    "gta_review": [
+      "instructor unknown"
+    ],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2633",
     "crn": "2633",
     "course": "COMP 4442",
     "section": "101",
@@ -641,11 +783,14 @@
     "room": "",
     "instructor": "",
     "seats": 25,
-    "enrolled": 17,
+    "enrolled": 18,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 17
+    "total_enrollment": 18
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "4381",
     "crn": "4381",
     "course": "COMP 4450",
     "section": "1",
@@ -658,11 +803,14 @@
     "room": "",
     "instructor": "Connin, Sean L.",
     "seats": 25,
-    "enrolled": 20,
+    "enrolled": 23,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 20
+    "total_enrollment": 23
   },
   {
+    "gta_review": [],
+    "lower_crosslist": true,
+    "crosslisted_crn": "2455",
     "crn": "2455",
     "course": "COMP 4581",
     "section": "101",
@@ -675,11 +823,16 @@
     "room": "ECS 300",
     "instructor": "Durso, Catherine S.",
     "seats": 25,
-    "enrolled": 12,
+    "enrolled": 14,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 12
+    "total_enrollment": 14
   },
   {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "3846,3848",
     "crn": "3846",
     "course": "COMP 4703",
     "section": "1",
@@ -692,42 +845,30 @@
     "room": "ECS 301",
     "instructor": "Petrehn, Sydney M.",
     "seats": 20,
-    "enrolled": 13,
-    "crosslisted_enrollment": 19,
-    "total_enrollment": 32
+    "enrolled": 19,
+    "crosslisted_enrollment": 20,
+    "total_enrollment": 39
   },
   {
-    "crn": "5148",
-    "course": "COMP 4705",
-    "section": "2",
-    "title": "Advanced Topics-Programming",
-    "course_type": "Lecture",
-    "meeting_dates": "04-JAN-2027 to 19-MAR-2027",
-    "time": "5:00PM-6:50PM",
-    "days": "M,W",
-    "hours": "4",
-    "room": "",
-    "instructor": "Tazi, Faiza",
-    "seats": 20,
-    "enrolled": 3,
-    "crosslisted_enrollment": 23,
-    "total_enrollment": 26
-  },
-  {
+    "gta_review": [
+      "confirm inferred crosslist"
+    ],
+    "lower_crosslist": false,
+    "crosslisted_crn": "5237,5358",
     "crn": "5237",
     "course": "COMP 4732",
     "section": "1",
     "title": "Human-Centered Data Sec & Priv",
     "course_type": "Lecture/Lab",
-    "meeting_dates": "04-JAN-2027 to 19-MAR-2027",
+    "meeting_dates": "04-JAN-2027 to 15-MAR-2027",
     "time": "5:00PM-6:50PM",
     "days": "M,W",
     "hours": "4",
-    "room": "",
+    "room": "ECS 410",
     "instructor": "Tazi, Faiza",
     "seats": 20,
-    "enrolled": 7,
-    "crosslisted_enrollment": 19,
-    "total_enrollment": 26
+    "enrolled": 13,
+    "crosslisted_enrollment": 11,
+    "total_enrollment": 24
   }
 ]

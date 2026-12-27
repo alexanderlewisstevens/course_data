@@ -56,7 +56,8 @@
     "total_enrollment": 29,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4690",
-    "conflicts": "3023,3024,3026,3325,4996,5061"
+    "conflicts": "3023,3024,3026,3325,4996,5061",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -115,7 +116,8 @@
     "total_enrollment": 15,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "5008",
-    "conflicts": "3360,4692"
+    "conflicts": "3360,4692",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -174,7 +176,8 @@
     "total_enrollment": 20,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3023",
-    "conflicts": "3026,3325,4690,4996,5061"
+    "conflicts": "3026,3325,4690,4996,5061",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -233,7 +236,8 @@
     "total_enrollment": 13,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3024",
-    "conflicts": "3026,3325,4690,4996,5061"
+    "conflicts": "3026,3325,4690,4996,5061",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -292,7 +296,8 @@
     "total_enrollment": 36,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3025",
-    "conflicts": "1330,3033"
+    "conflicts": "1330,3033",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -351,7 +356,8 @@
     "total_enrollment": 20,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3026",
-    "conflicts": "3023,3024,3325,4690,4996,5061"
+    "conflicts": "3023,3024,3325,4690,4996,5061",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -410,7 +416,8 @@
     "total_enrollment": 24,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3031",
-    "conflicts": "2119,4691"
+    "conflicts": "2119,4691",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -469,7 +476,8 @@
     "total_enrollment": 13,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3032",
-    "conflicts": "2797,3824,4696"
+    "conflicts": "2797,3824,4696",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -528,7 +536,8 @@
     "total_enrollment": 5,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3033",
-    "conflicts": "1330,3025"
+    "conflicts": "1330,3025",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -587,7 +596,8 @@
     "total_enrollment": 13,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3034",
-    "conflicts": "4689,4693,5144"
+    "conflicts": "4689,4693,5144",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -646,7 +656,8 @@
     "total_enrollment": 13,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3360",
-    "conflicts": "4692,5008"
+    "conflicts": "4692,5008",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -705,7 +716,8 @@
     "total_enrollment": 36,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4285",
-    "conflicts": "2578,3029,3324,3901,5053"
+    "conflicts": "2578,3029,3324,3901,5053",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -764,7 +776,8 @@
     "total_enrollment": 33,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2119",
-    "conflicts": "3031,4691"
+    "conflicts": "3031,4691",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -823,7 +836,8 @@
     "total_enrollment": 11,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2797",
-    "conflicts": "3032,3824,4696"
+    "conflicts": "3032,3824,4696",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -882,7 +896,8 @@
     "total_enrollment": 14,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3325",
-    "conflicts": "3023,3024,3026,4690,4996,5061"
+    "conflicts": "3023,3024,3026,4690,4996,5061",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -938,7 +953,10 @@
     "total_enrollment": 9,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3618",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": [
+      "meeting time unknown"
+    ]
   },
   {
     "term": "202610",
@@ -997,7 +1015,8 @@
     "total_enrollment": 19,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3029",
-    "conflicts": "2013,2578,3324,3901,4273,4285,5053"
+    "conflicts": "2013,2578,3324,3901,4273,4285,5053",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -1055,7 +1074,8 @@
     "total_enrollment": 18,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3901",
-    "conflicts": "2013,2578,3029,3324,4273,4285,5053"
+    "conflicts": "2013,2578,3029,3324,4273,4285,5053",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -1114,7 +1134,8 @@
     "total_enrollment": 24,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2580",
-    "conflicts": "2013,2794,4273,4984,5035"
+    "conflicts": "2013,2794,4273,4984,5035",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -1172,7 +1193,8 @@
     "total_enrollment": 22,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2573",
-    "conflicts": "2213,2579,3318,3952,4274,4287,4289,5009,5010,5011,5060"
+    "conflicts": "2213,2579,3318,3952,4274,4287,4289,5009,5010,5011,5060",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -1231,7 +1253,8 @@
     "total_enrollment": 8,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4984",
-    "conflicts": "2013,2580,2794,4273,5035"
+    "conflicts": "2013,2580,2794,4273,5035",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -1289,7 +1312,8 @@
     "total_enrollment": 19,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "5035",
-    "conflicts": "2580,4273,4984"
+    "conflicts": "2580,4273,4984",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -1348,7 +1372,8 @@
     "total_enrollment": 16,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1330",
-    "conflicts": "3025,3033"
+    "conflicts": "3025,3033",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -1407,7 +1432,10 @@
     "total_seats": 29,
     "total_enrollment": 18,
     "crosslisted_enrollment": 11,
-    "conflicts": "2013,2578,3029,3901,4273,4285"
+    "conflicts": "2013,2578,3029,3901,4273,4285",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202610",
@@ -1466,7 +1494,8 @@
     "total_enrollment": 24,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4996",
-    "conflicts": "3023,3024,3026,3325,4690,5061"
+    "conflicts": "3023,3024,3026,3325,4690,5061",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -1525,7 +1554,10 @@
     "total_seats": 35,
     "total_enrollment": 10,
     "crosslisted_enrollment": 5,
-    "conflicts": "2213,2573,2579,3318,3334,3952,4289,5009,5010,5060"
+    "conflicts": "2213,2573,2579,3318,3334,3952,4289,5009,5010,5060",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202610",
@@ -1584,7 +1616,8 @@
     "total_enrollment": 13,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3318",
-    "conflicts": "2213,2573,2579,3334,3952,4287,4289,5009,5010,5011,5060"
+    "conflicts": "2213,2573,2579,3334,3952,4287,4289,5009,5010,5011,5060",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -1643,7 +1676,8 @@
     "total_enrollment": 35,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3824",
-    "conflicts": "2797,3032,4696"
+    "conflicts": "2797,3032,4696",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -1702,7 +1736,10 @@
     "total_seats": 30,
     "total_enrollment": 12,
     "crosslisted_enrollment": 8,
-    "conflicts": "2573,2579,3318,3334,3952,4274,4287,4289,5009,5010,5011"
+    "conflicts": "2573,2579,3318,3334,3952,4274,4287,4289,5009,5010,5011",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202610",
@@ -1761,7 +1798,10 @@
     "total_seats": 50,
     "total_enrollment": 10,
     "crosslisted_enrollment": 0,
-    "conflicts": "2213,2573,2579,3318,3334,3952,4287,4289,5011,5060"
+    "conflicts": "2213,2573,2579,3318,3334,3952,4287,4289,5011,5060",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202610",
@@ -1820,7 +1860,8 @@
     "total_enrollment": 33,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4689",
-    "conflicts": "3034,4693,5144"
+    "conflicts": "3034,4693,5144",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -1879,7 +1920,10 @@
     "total_seats": 30,
     "total_enrollment": 23,
     "crosslisted_enrollment": 18,
-    "conflicts": "2789,2790,2791,4274"
+    "conflicts": "2789,2790,2791,4274",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202610",
@@ -1938,7 +1982,10 @@
     "total_seats": 45,
     "total_enrollment": 34,
     "crosslisted_enrollment": 17,
-    "conflicts": "2213,2573,2579,3318,3334,4274,4287,5009,5010,5011,5060"
+    "conflicts": "2213,2573,2579,3318,3334,4274,4287,5009,5010,5011,5060",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202610",
@@ -1997,7 +2044,8 @@
     "total_enrollment": 29,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4691",
-    "conflicts": "2119,3031"
+    "conflicts": "2119,3031",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -2056,7 +2104,8 @@
     "total_enrollment": 17,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4692",
-    "conflicts": "3360,5008"
+    "conflicts": "3360,5008",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -2115,7 +2164,10 @@
     "total_seats": 31,
     "total_enrollment": 29,
     "crosslisted_enrollment": 2,
-    "conflicts": "3034,4689"
+    "conflicts": "3034,4689",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202610",
@@ -2174,7 +2226,8 @@
     "total_enrollment": 9,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4696",
-    "conflicts": "2797,3032,3824"
+    "conflicts": "2797,3032,3824",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -2233,7 +2286,8 @@
     "total_enrollment": 10,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4273",
-    "conflicts": "2013,2578,2580,2794,3029,3324,3901,4984,5035,5053"
+    "conflicts": "2013,2578,2580,2794,3029,3324,3901,4984,5035,5053",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -2292,7 +2346,8 @@
     "total_enrollment": 8,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "4274",
-    "conflicts": "2213,2573,2579,2789,2790,2791,3334,3952,4289,4916,4921,5060"
+    "conflicts": "2213,2573,2579,2789,2790,2791,3334,3952,4289,4916,4921,5060",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -2350,7 +2405,8 @@
     "total_enrollment": 11,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2013",
-    "conflicts": "2578,2580,2794,3029,3324,3901,4273,4984,5053"
+    "conflicts": "2578,2580,2794,3029,3324,3901,4273,4984,5053",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -2406,7 +2462,8 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1730",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -2462,7 +2519,8 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2473",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -2518,7 +2576,8 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3052",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -2574,7 +2633,8 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3351",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -2630,7 +2690,8 @@
     "total_enrollment": 1,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2170",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -2686,7 +2747,8 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2180",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -2744,7 +2806,8 @@
     "total_enrollment": 1,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2313",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -2800,7 +2863,8 @@
     "total_enrollment": 1,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2472",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -2856,7 +2920,8 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2474",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -2912,7 +2977,8 @@
     "total_enrollment": 1,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2613",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -2968,7 +3034,8 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2621",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -3024,7 +3091,8 @@
     "total_enrollment": 1,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1878",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -3083,7 +3151,10 @@
     "total_seats": 29,
     "total_enrollment": 18,
     "crosslisted_enrollment": 7,
-    "conflicts": "2013,2578,3029,3901,4273,4285"
+    "conflicts": "2013,2578,3029,3901,4273,4285",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202610",
@@ -3141,7 +3212,8 @@
     "total_enrollment": 3,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2789",
-    "conflicts": "2791,4274,4916,4921"
+    "conflicts": "2791,4274,4916,4921",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -3200,7 +3272,10 @@
     "total_seats": 35,
     "total_enrollment": 10,
     "crosslisted_enrollment": 5,
-    "conflicts": "2213,2573,2579,3318,3334,3952,4289,5009,5010,5060"
+    "conflicts": "2213,2573,2579,3318,3334,3952,4289,5009,5010,5060",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202610",
@@ -3258,7 +3333,8 @@
     "total_enrollment": 13,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2790",
-    "conflicts": "4274,4916,4921"
+    "conflicts": "4274,4916,4921",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -3316,7 +3392,8 @@
     "total_enrollment": 12,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2791",
-    "conflicts": "2789,4274,4916,4921"
+    "conflicts": "2789,4274,4916,4921",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -3375,7 +3452,10 @@
     "total_seats": 30,
     "total_enrollment": 12,
     "crosslisted_enrollment": 4,
-    "conflicts": "2573,2579,3318,3334,3952,4274,4287,4289,5009,5010,5011"
+    "conflicts": "2573,2579,3318,3334,3952,4274,4287,4289,5009,5010,5011",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202610",
@@ -3433,7 +3513,8 @@
     "total_enrollment": 23,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2578",
-    "conflicts": "2013,3029,3324,3901,4273,4285,5053"
+    "conflicts": "2013,3029,3324,3901,4273,4285,5053",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -3491,7 +3572,8 @@
     "total_enrollment": 7,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2794",
-    "conflicts": "2013,2580,4273,4984"
+    "conflicts": "2013,2580,4273,4984",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -3550,7 +3632,10 @@
     "total_seats": 50,
     "total_enrollment": 10,
     "crosslisted_enrollment": 10,
-    "conflicts": "2213,2573,2579,3318,3334,3952,4287,4289,5011,5060"
+    "conflicts": "2213,2573,2579,3318,3334,3952,4287,4289,5011,5060",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202610",
@@ -3609,7 +3694,8 @@
     "total_enrollment": 8,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "5061",
-    "conflicts": "3023,3024,3026,3325,4690,4996"
+    "conflicts": "3023,3024,3026,3325,4690,4996",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -3667,7 +3753,8 @@
     "total_enrollment": 16,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3334",
-    "conflicts": "2213,3318,3952,4274,4287,4289,5009,5010,5011,5060"
+    "conflicts": "2213,3318,3952,4274,4287,4289,5009,5010,5011,5060",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -3725,7 +3812,8 @@
     "total_enrollment": 5,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2579",
-    "conflicts": "2213,2573,3318,3952,4274,4287,4289,5009,5010,5011,5060"
+    "conflicts": "2213,2573,3318,3952,4274,4287,4289,5009,5010,5011,5060",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -3784,7 +3872,10 @@
     "total_seats": 30,
     "total_enrollment": 23,
     "crosslisted_enrollment": 5,
-    "conflicts": "2789,2790,2791,4274"
+    "conflicts": "2789,2790,2791,4274",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202610",
@@ -3843,7 +3934,10 @@
     "total_seats": 45,
     "total_enrollment": 34,
     "crosslisted_enrollment": 17,
-    "conflicts": "2213,2573,2579,3318,3334,4274,4287,5009,5010,5011,5060"
+    "conflicts": "2213,2573,2579,3318,3334,4274,4287,5009,5010,5011,5060",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
   },
   {
     "term": "202610",
@@ -3902,7 +3996,10 @@
     "total_seats": 31,
     "total_enrollment": 29,
     "crosslisted_enrollment": 27,
-    "conflicts": "3034,4689"
+    "conflicts": "3034,4689",
+    "gta_review": [
+      "enrolled with zero seats"
+    ]
   },
   {
     "term": "202610",
@@ -3958,7 +4055,10 @@
     "total_enrollment": 1,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "3102",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": [
+      "enrolled with zero seats"
+    ]
   },
   {
     "term": "202610",
@@ -4014,7 +4114,8 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1490",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -4070,7 +4171,8 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2622",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -4126,7 +4228,8 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1803",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -4182,7 +4285,8 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2077",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -4238,7 +4342,8 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2631",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -4294,7 +4399,8 @@
     "total_enrollment": 1,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "5352",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -4350,7 +4456,8 @@
     "total_enrollment": 2,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "5450",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -4406,7 +4513,8 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1371",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -4462,7 +4570,8 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "1388",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -4518,7 +4627,8 @@
     "total_enrollment": 0,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "2453",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   },
   {
     "term": "202610",
@@ -4574,6 +4684,7 @@
     "total_enrollment": 2,
     "crosslisted_enrollment": 0,
     "crosslisted_crn": "5426",
-    "conflicts": ""
+    "conflicts": "",
+    "gta_review": []
   }
 ]
