@@ -6,12 +6,13 @@ Checks:
 - Crosslist symmetry: within each (term, time, days, instructor) group of size >1,
   crosslist lists all other CRNs in the group.
 - Totals: total_seats / total_enrollment equal the sum of seats/enrolled in the group.
-- Lower-crosslist: true only on the lowest course number in the group (or all true if no numbers parsed).
+- Lower-crosslist: choose one eligible representative first, then the lowest course and section.
 - Conflicts: for each (term, time, days) slot, conflicts list is group CRNs minus self minus crosslist siblings.
 """
 
 from __future__ import annotations
 
+from datetime import datetime
 import json
 import pathlib
 import re
@@ -85,8 +86,13 @@ def validate_crosslist(rows: List[Dict]) -> List[str]:
         crns = [g.get("crn", "").strip() for g in group if g.get("crn")]
         total_seats = sum(_to_int(g.get("seats", 0)) for g in group)
         total_enr = sum(_to_int(g.get("enrolled", 0)) for g in group)
-        nums = [n for n in (_course_number(g) for g in group) if n is not None]
-        min_num = min(nums) if nums else None
+
+        def order(r):
+            sec = str(r.get("section") or "")
+            section = (0, int(sec)) if sec.isdigit() else (1, sec)
+            return (not r["gta_eligible"], _course_number(r) or 10**9, section, r["crn"])
+
+        lead = min(group, key=order)
         for g in group:
             crn = g.get("crn", "").strip()
             expected = sorted([c for c in crns if c and c != crn])
@@ -98,8 +104,7 @@ def validate_crosslist(rows: List[Dict]) -> List[str]:
             if g.get("total_enrollment") != total_enr:
                 errors.append(f"total_enrollment mismatch for {crn}: {g.get('total_enrollment')} != {total_enr}")
             ln = g.get("lower_crosslist")
-            num = _course_number(g)
-            expected_lower = True if (min_num is None or (num is not None and num == min_num)) else False
+            expected_lower = g is lead
             if ln != expected_lower:
                 errors.append(f"lower_crosslist mismatch for {crn}: {ln} != {expected_lower}")
     return errors
@@ -148,10 +153,37 @@ def validate_conflicts(rows: List[Dict]) -> List[str]:
     return errors
 
 
+def validate_sources(rows: List[Dict]) -> List[str]:
+    errors = [] if rows else ["empty course feed"]
+    seen = set()
+    for row in rows:
+        key = (row.get("term"), row.get("crn"))
+        if not all(key) or key in seen:
+            errors.append(f"missing or duplicate key {key}")
+        seen.add(key)
+        for field, single_day in (("meeting_dates", False), ("exam_meeting_dates", True)):
+            value = row.get(field)
+            if not value:
+                continue
+            try:
+                start, end = [datetime.strptime(d.strip(), "%d-%b-%Y") for d in value.split(" to ")]
+                if start > end or (single_day and start != end) or (
+                    not single_day and start == end and row.get("gta_eligible")
+                ):
+                    errors.append(f"{key} check class vs exam in {field}: {value}")
+            except ValueError:
+                errors.append(f"{key} invalid {field}: {value}")
+        if row.get("time") and not _parse_time_range(row["time"]):
+            errors.append(f"{key} invalid time")
+        if row.get("gta_eligible") and not row.get("meeting_dates"):
+            errors.append(f"{key} missing class dates")
+    return errors
+
+
 def main() -> None:
     path = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path("data/processed/course_all_processed.json")
     rows = load_rows(path)
-    errs = []
+    errs = validate_sources(rows)
     errs.extend(validate_crosslist(rows))
     errs.extend(validate_conflicts(rows))
     if errs:
