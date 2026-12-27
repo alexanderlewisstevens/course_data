@@ -159,6 +159,9 @@ def write_gta_subset(term: str, rows: List[Dict], outdir: pathlib.Path) -> pathl
         crosslist_enr = max(_to_int(total_enr) - enrolled, 0)
         payload.append(
             {
+                "gta_review": r["gta_review"],
+                "lower_crosslist": r["lower_crosslist"],
+                "crosslisted_crn": r["crosslisted_crn"],
                 "crn": (r.get("crn") or "").strip(),
                 "course": r.get("course", ""),
                 "section": r.get("section", ""),
@@ -183,8 +186,19 @@ def write_gta_subset(term: str, rows: List[Dict], outdir: pathlib.Path) -> pathl
 
 
 def process_rows(rows: List[Dict]) -> List[Dict]:
-    # Normalize times, days, dates for each row (nested under "normalized")
+    seen = set()
     for row in rows:
+        key = (row.get("term"), row.get("crn"))
+        if not all(key) or key in seen:
+            raise ValueError(f"Missing or duplicate term / CRN: {key}")
+        seen.add(key)
+        for field in ("seats", "enrolled"):
+            if not str(row.get(field, "")).isdigit():
+                raise ValueError(f"{key}: invalid {field}")
+        # Reprocessing a record after a schedule change must clear old siblings.
+        for field in ("crosslist", "crosslisted_crn", "crosslisted_enrollment",
+                      "total_seats", "total_enrollment", "lower_crosslist", "conflicts"):
+            row.pop(field, None)
         trange = _parse_time_range(row.get("time", ""))
         days_list = _parse_days(row.get("days", ""))
         drange = _parse_date_range(row.get("meeting_dates", ""))
@@ -218,8 +232,6 @@ def process_rows(rows: List[Dict]) -> List[Dict]:
 
     # Group by (term, time, days, instructor) within the same term for crosslisting
     xlist_groups = {}
-    # Group by (term, time, days) for conflicts (independent of instructor)
-    conflict_groups = {}
     for idx, row in enumerate(rows):
         term = row.get("term", "").strip()
         time = row.get("time", "").strip()
@@ -228,9 +240,6 @@ def process_rows(rows: List[Dict]) -> List[Dict]:
         if term and time and days and instructor:
             key = (term, time, days, instructor)
             xlist_groups.setdefault(key, []).append(idx)
-        if term and time and days:
-            ckey = (term, time, days)
-            conflict_groups.setdefault(ckey, []).append(idx)
 
     for key, indices in xlist_groups.items():
         if len(indices) < 2:
@@ -238,7 +247,7 @@ def process_rows(rows: List[Dict]) -> List[Dict]:
         total_seats = 0
         total_enrolled = 0
         crns_in_group = []
-        course_numbers = []
+
         for i in indices:
             row = rows[i]
             crn = row.get("crn", "").strip()
@@ -246,10 +255,10 @@ def process_rows(rows: List[Dict]) -> List[Dict]:
                 crns_in_group.append(crn)
             total_seats += _to_int(row.get("seats", "0"))
             total_enrolled += _to_int(row.get("enrolled", "0"))
-            course_numbers.append(_course_number(row))
 
-        parsed_numbers = [n for n in course_numbers if n is not None]
-        min_number = min(parsed_numbers) if parsed_numbers else None
+        # A zero-capacity sibling must not hide the whole group in the Excel filter.
+        candidates = [i for i in indices if rows[i]["gta_eligible"]] or indices
+        lead = min(candidates, key=lambda i: _gta_sort_key(rows[i]))
 
         for i in indices:
             row = rows[i]
@@ -257,8 +266,7 @@ def process_rows(rows: List[Dict]) -> List[Dict]:
             row["crosslisted_crn"] = ",".join(sorted(crns_in_group)) if crns_in_group else crn
             others = [c for c in crns_in_group if c != crn]
             row["crosslist"] = ",".join(sorted(others)) if others else ""
-            num = _course_number(row)
-            row["lower_crosslist"] = True if (min_number is None or (num is not None and num == min_number)) else False
+            row["lower_crosslist"] = i == lead
             row["total_seats"] = total_seats if total_seats else _to_int(row.get("seats", "0"))
             row["total_enrollment"] = total_enrolled if total_enrolled else _to_int(row.get("enrolled", "0"))
             enrolled_val = _to_int(row.get("enrolled", 0))
@@ -322,6 +330,18 @@ def process_rows(rows: List[Dict]) -> List[Dict]:
         row["gta_eligible"] = bool(row.get("gta_eligible", False))
         row["lower_crosslist"] = bool(row.get("lower_crosslist", False))
 
+        review = []
+        if row["gta_eligible"]:
+            if row["time_start_minutes"] is None or not row["days_list"]:
+                review.append("meeting time unknown")
+            if not row.get("instructor"):
+                review.append("instructor unknown")
+            if row["crosslist"]:
+                review.append("confirm inferred crosslist")
+        if row["enrolled"] and not row["seats"]:
+            review.append("enrolled with zero seats")
+        row["gta_review"] = review
+
     rows.sort(key=_row_sort_key)
     return rows
 
@@ -358,12 +378,12 @@ def process_inputs(inputs: Iterable[pathlib.Path], outdir: pathlib.Path, combine
 
 def cli(argv: List[str] | None = None) -> None:
     parser = argparse.ArgumentParser(description="Post-process course JSON files.")
-    parser.add_argument("inputs", nargs="*", help="Input JSON files to process. Default: data/raw/course_COMP_*.json")
+    parser.add_argument("inputs", nargs="*", help="Input JSON files to process. Default: data/course_COMP_*.json")
     parser.add_argument("--outdir", default="data/processed", help="Directory for processed JSON outputs.")
     parser.add_argument("--combine", default="data/processed/course_all_processed.json", help="Combined output JSON path.")
     args = parser.parse_args(argv)
 
-    raw_dir = pathlib.Path("data/raw")
+    raw_dir = pathlib.Path("data")
     input_paths = [pathlib.Path(p) for p in args.inputs] if args.inputs else _default_inputs(raw_dir)
     if not input_paths:
         print("No input files found. Provide inputs or place files under data/raw/")

@@ -16,8 +16,13 @@ from __future__ import annotations
 import csv
 import dataclasses
 import pathlib
+import re
+from datetime import datetime
 import sys
 from typing import Optional
+
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 import requests
 from bs4 import BeautifulSoup
@@ -73,6 +78,48 @@ class CourseRow:
     exam_days: str = ""
     exam_room: str = ""
     description: str = ""
+
+
+def make_session() -> requests.Session:
+    """Retry only these read-only registrar form submissions, with backoff."""
+    session = requests.Session()
+    session.headers.update({"User-Agent": "du-course-scraper/0.1"})
+    retries = Retry(
+        total=2, backoff_factor=4, allowed_methods={"GET", "POST"},
+        status_forcelist=(429, 500, 502, 503, 504), respect_retry_after_header=True,
+    )
+    session.mount(BASE_URL, HTTPAdapter(max_retries=retries))
+    return session
+
+
+def span(dates: str) -> int:
+    try:
+        first, last = [datetime.strptime(s.strip(), "%d-%b-%Y") for s in dates.split(" to ")]
+    except ValueError:
+        raise ValueError(f"Unrecognized meeting dates: {dates!r}") from None
+    if first > last:
+        raise ValueError(f"Reversed meeting dates: {dates!r}")
+    return (last - first).days
+
+
+def attach_meeting(row: CourseRow, fields: list[str]) -> None:
+    """Keep the recurring class as primary even when DU lists the final first."""
+    extra = tuple(fields[i] for i in (5, 6, 7, 9))
+    primary = (row.meeting_dates, row.time, row.days, row.room)
+    if extra == primary:
+        return
+    if not primary[0]:
+        row.meeting_dates, row.time, row.days, row.room = extra
+        row.course_type = fields[4] or row.course_type
+        return
+    a, b = span(primary[0]), span(extra[0])
+    if row.exam_meeting_dates or (a == 0) == (b == 0):
+        raise ValueError(f"CRN {row.crn}: ambiguous multiple meetings, review before publishing")
+    if a == 0:
+        row.meeting_dates, row.time, row.days, row.room = extra
+        row.course_type = fields[4] or row.course_type
+        extra = primary
+    row.exam_meeting_dates, row.exam_time, row.exam_days, row.exam_room = extra
 
 
 def fetch_terms_and_colleges(session: requests.Session) -> tuple[list[TermOption], list[CollegeOption]]:
@@ -138,29 +185,30 @@ def fetch_courses(
     soup = BeautifulSoup(resp.text, "html.parser")
     rows: list[CourseRow] = []
     last_course: Optional[CourseRow] = None
-    exam_eligible_types = {"lecture", "lecture/lab", "online/distance"}
+    seen: set[str] = set()
 
     for tr in soup.find_all("tr"):
         tds = tr.find_all("td")
         if len(tds) != 13:
             continue
         texts = [td.get_text(strip=True) for td in tds]
-        # Skip spacer rows that have mostly blanks
-        non_empty = [t for t in texts if t]
-        if len(non_empty) <= 3:
+        if not texts[0]:
+            if last_course and texts[5] and re.search(r"\d{2}-[A-Za-z]{3}-\d{4}", texts[5]):
+                attach_meeting(last_course, texts)
+            elif last_course and any(texts[3:8]):
+                parts = [last_course.description, *texts[3:8], texts[9]]
+                last_course.description = " | ".join(p for p in parts if p)
             continue
-        # Rows without a CRN are final exam/extra meeting rows; attach to previous course.
-        if not texts[0] and last_course:
-            if last_course.course_type.strip().lower() in exam_eligible_types and not last_course.exam_meeting_dates:
-                last_course.exam_meeting_dates = texts[5]
-                last_course.exam_time = texts[6]
-                last_course.exam_days = texts[7]
-                last_course.exam_room = texts[9]
+        if not texts[0].isdigit():
+            if texts[0].casefold() == "crn":
+                last_course = None
                 continue
-            if last_course.course_type.strip().lower() in exam_eligible_types and not last_course.description:
-                desc_parts = [texts[3], texts[4], texts[5], texts[6], texts[7], texts[9]]
-                last_course.description = " | ".join([p for p in desc_parts if p])
-            continue
+            raise ValueError(f"Unexpected CRN field {texts[0]!r}")
+        if texts[0] in seen or not texts[1].startswith(subject.code + " "):
+            raise ValueError(f"Duplicate or mismatched CRN {texts[0]}")
+        if not all(s.isdigit() for s in texts[11:13]):
+            raise ValueError(f"CRN {texts[0]} has invalid seat or enrollment counts")
+        seen.add(texts[0])
         rows.append(
             CourseRow(
                 term=subject.term or term_label or "",
@@ -183,6 +231,13 @@ def fetch_courses(
             )
         )
         last_course = rows[-1]
+    if not rows:
+        raise ValueError(f"No course rows for {subject.value}")
+    for row in rows:
+        if row.meeting_dates and span(row.meeting_dates) == 0 and row.course_type.lower() in (
+            "lecture", "lecture/lab", "online/distance", "lab"
+        ):
+            raise ValueError(f"CRN {row.crn}: single date without a recurring class, review before publishing")
     return rows
 
 
@@ -205,12 +260,11 @@ def write_courses_json(rows: list[CourseRow], path: pathlib.Path) -> None:
 
 def demo(
     term_value: str = "202670",
-    college_value: str = "ALL",
+    college_value: str = "EN",
     subject_code: str = "COMP",
     output_path: pathlib.Path = COURSE_LIST_PATH,
 ) -> None:
-    session = requests.Session()
-    session.headers.update({"User-Agent": "du-course-scraper/0.1"})
+    session = make_session()
 
     subjects = fetch_subjects(session, term_value, college_value)
     match: Optional[SubjectOption] = None
@@ -236,7 +290,7 @@ def demo(
 
 if __name__ == "__main__":
     term = sys.argv[1] if len(sys.argv) > 1 else "202670"  # Autumn Quarter 2026
-    college = sys.argv[2] if len(sys.argv) > 2 else "ALL"  # All Colleges
+    college = sys.argv[2] if len(sys.argv) > 2 else "EN"  # Engineering & Computer Science
     subject = sys.argv[3] if len(sys.argv) > 3 else "COMP"  # Computer Science
     out_path = pathlib.Path(sys.argv[4]) if len(sys.argv) > 4 else COURSE_LIST_PATH
     demo(term, college, subject, out_path)
