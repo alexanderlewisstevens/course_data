@@ -1161,7 +1161,7 @@
     "room": "ECS 300",
     "instructor": "Hannum, Andrew T.",
     "seats": 29,
-    "enrolled": 15,
+    "enrolled": 16,
     "exam_meeting_dates": "17-MAR-2027 to 17-MAR-2027",
     "exam_time": "12:00PM-1:50PM",
     "exam_days": "W",
@@ -1199,7 +1199,7 @@
     "crosslist": "4884",
     "lower_crosslist": true,
     "total_seats": 37,
-    "total_enrollment": 19,
+    "total_enrollment": 20,
     "crosslisted_enrollment": 4,
     "conflicts": "2638,5289,5291",
     "gta_review": [
@@ -2914,8 +2914,8 @@
     "crosslist": "3234",
     "lower_crosslist": false,
     "total_seats": 37,
-    "total_enrollment": 19,
-    "crosslisted_enrollment": 15,
+    "total_enrollment": 20,
+    "crosslisted_enrollment": 16,
     "conflicts": "2638,5289,5291",
     "gta_review": [
       "confirm inferred crosslist"

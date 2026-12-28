@@ -18,7 +18,7 @@ term,college,subject_code,subject_label,crn,course,section,title,course_type,mee
 202710,EN,COMP,Computer Science,3928,COMP 3334,1,Parallel & Distrib Comp DSAI,Lecture,04-JAN-2027 to 15-MAR-2027,5:00PM-6:50PM,"M,W",4,ECS 201,"Kraft, Aaron R.",12,9,18-MAR-2027 to 18-MAR-2027,4:00PM-5:50PM,R,ECS 201,
 202710,EN,COMP,Computer Science,3881,COMP 3352,1,Elements of Compiler Design,Lecture,04-JAN-2027 to 15-MAR-2027,10:00AM-11:50AM,"T,R",4,ECS 300,"Hu, Andrew J.",28,6,16-MAR-2027 to 16-MAR-2027,10:00AM-11:50AM,T,ECS 300,
 202710,EN,COMP,Computer Science,3030,COMP 3381,1,Software Engineering I,Lecture,04-JAN-2027 to 15-MAR-2027,4:00PM-5:50PM,"T,R",4,ECS 200,"Rutherford, Matthew J.",30,12,16-MAR-2027 to 16-MAR-2027,4:00PM-5:50PM,T,ECS 200,
-202710,EN,COMP,Computer Science,3234,COMP 3410,1,Web Programming I,Lecture,04-JAN-2027 to 15-MAR-2027,12:00PM-1:50PM,"M,W",4,ECS 300,"Hannum, Andrew T.",29,15,17-MAR-2027 to 17-MAR-2027,12:00PM-1:50PM,W,ECS 300,
+202710,EN,COMP,Computer Science,3234,COMP 3410,1,Web Programming I,Lecture,04-JAN-2027 to 15-MAR-2027,12:00PM-1:50PM,"M,W",4,ECS 300,"Hannum, Andrew T.",29,16,17-MAR-2027 to 17-MAR-2027,12:00PM-1:50PM,W,ECS 300,
 202710,EN,COMP,Computer Science,3848,COMP 3703,1,Topics-Artificial Intelligence,Lecture,04-JAN-2027 to 15-MAR-2027,7:00PM-8:50PM,"M,W",4,ECS 301,"Petrehn, Sydney M.",20,20,,,,,
 202710,EN,COMP,Computer Science,4869,COMP 3705,1,Topics in Computer Science,,,,,4,,,0,3,,,,,
 202710,EN,COMP,Computer Science,5358,COMP 3732,1,Human-Centered Data Sec & Priv,Lecture,04-JAN-2027 to 15-MAR-2027,5:00PM-6:50PM,"M,W",4,ECS 410,"Tazi, Faiza",15,11,18-MAR-2027 to 18-MAR-2027,4:00PM-5:50PM,R,ECS 410,

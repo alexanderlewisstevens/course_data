@@ -407,9 +407,9 @@
     "room": "ECS 300",
     "instructor": "Hannum, Andrew T.",
     "seats": 29,
-    "enrolled": 15,
+    "enrolled": 16,
     "crosslisted_enrollment": 4,
-    "total_enrollment": 19
+    "total_enrollment": 20
   },
   {
     "gta_review": [
@@ -742,8 +742,8 @@
     "instructor": "Hannum, Andrew T.",
     "seats": 8,
     "enrolled": 4,
-    "crosslisted_enrollment": 15,
-    "total_enrollment": 19
+    "crosslisted_enrollment": 16,
+    "total_enrollment": 20
   },
   {
     "gta_review": [],
