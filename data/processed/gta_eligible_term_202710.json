@@ -215,9 +215,9 @@
     "room": "ECS 300",
     "instructor": "Albow, Mohammed M.",
     "seats": 35,
-    "enrolled": 17,
+    "enrolled": 18,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 17
+    "total_enrollment": 18
   },
   {
     "gta_review": [],
@@ -235,9 +235,9 @@
     "room": "ECS 301",
     "instructor": "Albow, Mohammed M.",
     "seats": 35,
-    "enrolled": 16,
+    "enrolled": 15,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 16
+    "total_enrollment": 15
   },
   {
     "gta_review": [],
@@ -255,9 +255,9 @@
     "room": "ECS 301",
     "instructor": "Anjum, Iffat",
     "seats": 25,
-    "enrolled": 6,
+    "enrolled": 7,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 6
+    "total_enrollment": 7
   },
   {
     "gta_review": [
@@ -408,8 +408,8 @@
     "instructor": "Hannum, Andrew T.",
     "seats": 29,
     "enrolled": 16,
-    "crosslisted_enrollment": 4,
-    "total_enrollment": 20
+    "crosslisted_enrollment": 3,
+    "total_enrollment": 19
   },
   {
     "gta_review": [
@@ -430,8 +430,8 @@
     "instructor": "Petrehn, Sydney M.",
     "seats": 20,
     "enrolled": 20,
-    "crosslisted_enrollment": 19,
-    "total_enrollment": 39
+    "crosslisted_enrollment": 20,
+    "total_enrollment": 40
   },
   {
     "gta_review": [
@@ -451,9 +451,9 @@
     "room": "ECS 410",
     "instructor": "Tazi, Faiza",
     "seats": 15,
-    "enrolled": 11,
+    "enrolled": 12,
     "crosslisted_enrollment": 13,
-    "total_enrollment": 24
+    "total_enrollment": 25
   },
   {
     "gta_review": [],
@@ -531,9 +531,9 @@
     "room": "ECS 201",
     "instructor": "Stevens, Alexander L.",
     "seats": 30,
-    "enrolled": 12,
+    "enrolled": 11,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 12
+    "total_enrollment": 11
   },
   {
     "gta_review": [],
@@ -571,9 +571,9 @@
     "room": "ECS 400",
     "instructor": "Gao, Sky T.",
     "seats": 30,
-    "enrolled": 24,
+    "enrolled": 25,
     "crosslisted_enrollment": 0,
-    "total_enrollment": 24
+    "total_enrollment": 25
   },
   {
     "gta_review": [],
@@ -741,9 +741,9 @@
     "room": "ECS 300",
     "instructor": "Hannum, Andrew T.",
     "seats": 8,
-    "enrolled": 4,
+    "enrolled": 3,
     "crosslisted_enrollment": 16,
-    "total_enrollment": 20
+    "total_enrollment": 19
   },
   {
     "gta_review": [],
@@ -845,9 +845,9 @@
     "room": "ECS 301",
     "instructor": "Petrehn, Sydney M.",
     "seats": 20,
-    "enrolled": 19,
+    "enrolled": 20,
     "crosslisted_enrollment": 20,
-    "total_enrollment": 39
+    "total_enrollment": 40
   },
   {
     "gta_review": [
@@ -868,7 +868,7 @@
     "instructor": "Tazi, Faiza",
     "seats": 20,
     "enrolled": 13,
-    "crosslisted_enrollment": 11,
-    "total_enrollment": 24
+    "crosslisted_enrollment": 12,
+    "total_enrollment": 25
   }
 ]
