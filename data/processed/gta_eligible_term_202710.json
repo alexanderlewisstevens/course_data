@@ -451,9 +451,9 @@
     "room": "ECS 410",
     "instructor": "Tazi, Faiza",
     "seats": 15,
-    "enrolled": 13,
+    "enrolled": 14,
     "crosslisted_enrollment": 13,
-    "total_enrollment": 26
+    "total_enrollment": 27
   },
   {
     "gta_review": [],
@@ -868,7 +868,7 @@
     "instructor": "Tazi, Faiza",
     "seats": 20,
     "enrolled": 13,
-    "crosslisted_enrollment": 13,
-    "total_enrollment": 26
+    "crosslisted_enrollment": 14,
+    "total_enrollment": 27
   }
 ]

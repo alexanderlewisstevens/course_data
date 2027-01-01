@@ -15162,7 +15162,7 @@
     "room": "ECS 410",
     "instructor": "Tazi, Faiza",
     "seats": 15,
-    "enrolled": 13,
+    "enrolled": 14,
     "exam_meeting_dates": "18-MAR-2027 to 18-MAR-2027",
     "exam_time": "4:00PM-5:50PM",
     "exam_days": "R",
@@ -15200,7 +15200,7 @@
     "crosslist": "5237",
     "lower_crosslist": true,
     "total_seats": 35,
-    "total_enrollment": 26,
+    "total_enrollment": 27,
     "crosslisted_enrollment": 13,
     "conflicts": "1952,2455,3034,3489,3928,4378,4379",
     "gta_review": [
@@ -17152,8 +17152,8 @@
     "crosslist": "5358",
     "lower_crosslist": false,
     "total_seats": 35,
-    "total_enrollment": 26,
-    "crosslisted_enrollment": 13,
+    "total_enrollment": 27,
+    "crosslisted_enrollment": 14,
     "conflicts": "1952,2455,3034,3489,3928,4378,4379",
     "gta_review": [
       "confirm inferred crosslist"
