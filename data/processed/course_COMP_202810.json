@@ -1,0 +1,3506 @@
+[
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2976",
+    "course": "COMP 1101",
+    "section": "1",
+    "title": "Analytical Inquiry I",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "10:00AM-11:50AM",
+    "days": "T,R",
+    "hours": "4",
+    "room": "",
+    "instructor": "Gao, Sky T.",
+    "seats": 30,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "10:00",
+        "end_24": "11:50",
+        "start_minutes": 600,
+        "end_minutes": 710
+      },
+      "days": {
+        "list": [
+          "T",
+          "R"
+        ],
+        "canonical": "TR"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "10:00",
+    "time_end_24": "11:50",
+    "time_start_minutes": 600,
+    "time_end_minutes": 710,
+    "days_canonical": "TR",
+    "days_list": "T,R",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 30,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2976",
+    "conflicts": "2571,2713,3095,3737",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "3726",
+    "course": "COMP 1112",
+    "section": "1",
+    "title": "Electronics for the Arts 2",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "2:00PM-3:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Hannum, Andrew T.",
+    "seats": 32,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "14:00",
+        "end_24": "15:50",
+        "start_minutes": 840,
+        "end_minutes": 950
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "14:00",
+    "time_end_24": "15:50",
+    "time_start_minutes": 840,
+    "time_end_minutes": 950,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 32,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "3726",
+    "conflicts": "1302,2573",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "3867",
+    "course": "COMP 1112",
+    "section": "4",
+    "title": "Electronics for the Arts 2",
+    "course_type": "Lab",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "12:00PM-1:50PM",
+    "days": "R",
+    "hours": "0",
+    "room": "",
+    "instructor": "Hannum, Andrew T.",
+    "seats": 16,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "12:00",
+        "end_24": "13:50",
+        "start_minutes": 720,
+        "end_minutes": 830
+      },
+      "days": {
+        "list": [
+          "R"
+        ],
+        "canonical": "R"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "12:00",
+    "time_end_24": "13:50",
+    "time_start_minutes": 720,
+    "time_end_minutes": 830,
+    "days_canonical": "R",
+    "days_list": "R",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 16,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "3867",
+    "conflicts": "",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "3868",
+    "course": "COMP 1112",
+    "section": "5",
+    "title": "Electronics for the Arts 2",
+    "course_type": "Lab",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "2:00PM-3:50PM",
+    "days": "R",
+    "hours": "0",
+    "room": "",
+    "instructor": "Hannum, Andrew T.",
+    "seats": 16,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "14:00",
+        "end_24": "15:50",
+        "start_minutes": 840,
+        "end_minutes": 950
+      },
+      "days": {
+        "list": [
+          "R"
+        ],
+        "canonical": "R"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "14:00",
+    "time_end_24": "15:50",
+    "time_start_minutes": 840,
+    "time_end_minutes": 950,
+    "days_canonical": "R",
+    "days_list": "R",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 16,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "3868",
+    "conflicts": "2569,2570,2734",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2569",
+    "course": "COMP 1202",
+    "section": "1",
+    "title": "Intro. to Computer Science II",
+    "course_type": "Lecture/Lab",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "2:00PM-2:50PM",
+    "days": "T,R",
+    "hours": "2",
+    "room": "",
+    "instructor": "Hu, Andrew J.",
+    "seats": 30,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "14:00",
+        "end_24": "14:50",
+        "start_minutes": 840,
+        "end_minutes": 890
+      },
+      "days": {
+        "list": [
+          "T",
+          "R"
+        ],
+        "canonical": "TR"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "14:00",
+    "time_end_24": "14:50",
+    "time_start_minutes": 840,
+    "time_end_minutes": 890,
+    "days_canonical": "TR",
+    "days_list": "T,R",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 30,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2569",
+    "conflicts": "2734,3868",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2570",
+    "course": "COMP 1202",
+    "section": "2",
+    "title": "Intro. to Computer Science II",
+    "course_type": "Lecture/Lab",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "3:00PM-3:50PM",
+    "days": "T,R",
+    "hours": "2",
+    "room": "",
+    "instructor": "Hu, Andrew J.",
+    "seats": 30,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "15:00",
+        "end_24": "15:50",
+        "start_minutes": 900,
+        "end_minutes": 950
+      },
+      "days": {
+        "list": [
+          "T",
+          "R"
+        ],
+        "canonical": "TR"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "15:00",
+    "time_end_24": "15:50",
+    "time_start_minutes": 900,
+    "time_end_minutes": 950,
+    "days_canonical": "TR",
+    "days_list": "T,R",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 30,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2570",
+    "conflicts": "2734,3868",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2571",
+    "course": "COMP 1351",
+    "section": "1",
+    "title": "Introduction to Programming I",
+    "course_type": "Lecture/Lab",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "10:00AM-11:50AM",
+    "days": "T,R",
+    "hours": "3",
+    "room": "",
+    "instructor": "Sinclair, Jordan",
+    "seats": 27,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "10:00",
+        "end_24": "11:50",
+        "start_minutes": 600,
+        "end_minutes": 710
+      },
+      "days": {
+        "list": [
+          "T",
+          "R"
+        ],
+        "canonical": "TR"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "10:00",
+    "time_end_24": "11:50",
+    "time_start_minutes": 600,
+    "time_end_minutes": 710,
+    "days_canonical": "TR",
+    "days_list": "T,R",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 27,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2571",
+    "conflicts": "2713,2976,3095,3737",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2572",
+    "course": "COMP 1352",
+    "section": "1",
+    "title": "Introduction to Programming II",
+    "course_type": "Lecture/Lab",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "10:00AM-11:50AM",
+    "days": "M,W",
+    "hours": "3",
+    "room": "",
+    "instructor": "Tazi, Faiza",
+    "seats": 30,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "10:00",
+        "end_24": "11:50",
+        "start_minutes": 600,
+        "end_minutes": 710
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "10:00",
+    "time_end_24": "11:50",
+    "time_start_minutes": 600,
+    "time_end_minutes": 710,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 30,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2572",
+    "conflicts": "1971",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2573",
+    "course": "COMP 1352",
+    "section": "5",
+    "title": "Introduction to Programming II",
+    "course_type": "Lecture/Lab",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "2:00PM-3:50PM",
+    "days": "M,W",
+    "hours": "3",
+    "room": "",
+    "instructor": "Stevens, Alexander L.",
+    "seats": 30,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "14:00",
+        "end_24": "15:50",
+        "start_minutes": 840,
+        "end_minutes": 950
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "14:00",
+    "time_end_24": "15:50",
+    "time_start_minutes": 840,
+    "time_end_minutes": 950,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 30,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2573",
+    "conflicts": "1302,3726",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2734",
+    "course": "COMP 2300",
+    "section": "1",
+    "title": "Discrete Structures in CS",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "2:00PM-3:50PM",
+    "days": "T,R",
+    "hours": "4",
+    "room": "",
+    "instructor": "Anjum, Iffat",
+    "seats": 39,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "14:00",
+        "end_24": "15:50",
+        "start_minutes": 840,
+        "end_minutes": 950
+      },
+      "days": {
+        "list": [
+          "T",
+          "R"
+        ],
+        "canonical": "TR"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "14:00",
+    "time_end_24": "15:50",
+    "time_start_minutes": 840,
+    "time_end_minutes": 950,
+    "days_canonical": "TR",
+    "days_list": "T,R",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 39,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2734",
+    "conflicts": "2569,2570,3868",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "1971",
+    "course": "COMP 2370",
+    "section": "1",
+    "title": "Data Struct. & Algorithms II",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "10:00AM-11:50AM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Albow, Mohammed M.",
+    "seats": 35,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "10:00",
+        "end_24": "11:50",
+        "start_minutes": 600,
+        "end_minutes": 710
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "10:00",
+    "time_end_24": "11:50",
+    "time_start_minutes": 600,
+    "time_end_minutes": 710,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 35,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "1971",
+    "conflicts": "2572",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2437",
+    "course": "COMP 2370",
+    "section": "2",
+    "title": "Data Struct. & Algorithms II",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "12:00PM-1:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Albow, Mohammed M.",
+    "seats": 35,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "12:00",
+        "end_24": "13:50",
+        "start_minutes": 720,
+        "end_minutes": 830
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "12:00",
+    "time_end_24": "13:50",
+    "time_start_minutes": 720,
+    "time_end_minutes": 830,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 35,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2437",
+    "conflicts": "2825,2979,3738,3869",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2713",
+    "course": "COMP 2381",
+    "section": "1",
+    "title": "Object-Oriented Software Dev.",
+    "course_type": "Lecture/Lab",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "10:00AM-11:50AM",
+    "days": "T,R",
+    "hours": "4",
+    "room": "",
+    "instructor": "Anjum, Iffat",
+    "seats": 25,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "10:00",
+        "end_24": "11:50",
+        "start_minutes": 600,
+        "end_minutes": 710
+      },
+      "days": {
+        "list": [
+          "T",
+          "R"
+        ],
+        "canonical": "TR"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "10:00",
+    "time_end_24": "11:50",
+    "time_start_minutes": 600,
+    "time_end_minutes": 710,
+    "days_canonical": "TR",
+    "days_list": "T,R",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 25,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2713",
+    "conflicts": "2571,2976,3095,3737",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "3442",
+    "course": "COMP 2401",
+    "section": "1",
+    "title": "Unix Command-Line Bootcamp",
+    "course_type": "Online/Distance",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "",
+    "days": "",
+    "hours": "1",
+    "room": "",
+    "instructor": "Rutherford, Matthew J.",
+    "seats": 50,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
+      },
+      "days": {
+        "list": [],
+        "canonical": ""
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 50,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "3442",
+    "conflicts": "",
+    "gta_review": [
+      "meeting time unknown"
+    ]
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "1302",
+    "course": "COMP 3200",
+    "section": "1",
+    "title": "Discrete Structures",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "2:00PM-3:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Kraft, Aaron R.",
+    "seats": 40,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "14:00",
+        "end_24": "15:50",
+        "start_minutes": 840,
+        "end_minutes": 950
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "14:00",
+    "time_end_24": "15:50",
+    "time_start_minutes": 840,
+    "time_end_minutes": 950,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 40,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "1302",
+    "conflicts": "2573,3726",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "3108",
+    "course": "COMP 3334",
+    "section": "1",
+    "title": "Parallel & Distrib Comp DSAI",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "5:00PM-6:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Kraft, Aaron R.",
+    "seats": 12,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "17:00",
+        "end_24": "18:50",
+        "start_minutes": 1020,
+        "end_minutes": 1130
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "17:00",
+    "time_end_24": "18:50",
+    "time_start_minutes": 1020,
+    "time_end_minutes": 1130,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslisted_crn": "2712,3108",
+    "crosslist": "2712",
+    "lower_crosslist": true,
+    "total_seats": 29,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "conflicts": "1880,2312,2922,3445,3446,3725,3917",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "3095",
+    "course": "COMP 3352",
+    "section": "1",
+    "title": "Elements of Compiler Design",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "10:00AM-11:50AM",
+    "days": "T,R",
+    "hours": "4",
+    "room": "",
+    "instructor": "Hu, Andrew J.",
+    "seats": 28,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "10:00",
+        "end_24": "11:50",
+        "start_minutes": 600,
+        "end_minutes": 710
+      },
+      "days": {
+        "list": [
+          "T",
+          "R"
+        ],
+        "canonical": "TR"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "10:00",
+    "time_end_24": "11:50",
+    "time_start_minutes": 600,
+    "time_end_minutes": 710,
+    "days_canonical": "TR",
+    "days_list": "T,R",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslisted_crn": "3095,3737",
+    "crosslist": "3737",
+    "lower_crosslist": true,
+    "total_seats": 34,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "conflicts": "2571,2713,2976",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2710",
+    "course": "COMP 3381",
+    "section": "1",
+    "title": "Software Engineering I",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "4:00PM-5:50PM",
+    "days": "T,R",
+    "hours": "4",
+    "room": "",
+    "instructor": "Rutherford, Matthew J.",
+    "seats": 30,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "16:00",
+        "end_24": "17:50",
+        "start_minutes": 960,
+        "end_minutes": 1070
+      },
+      "days": {
+        "list": [
+          "T",
+          "R"
+        ],
+        "canonical": "TR"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "16:00",
+    "time_end_24": "17:50",
+    "time_start_minutes": 960,
+    "time_end_minutes": 1070,
+    "days_canonical": "TR",
+    "days_list": "T,R",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 30,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2710",
+    "conflicts": "3444,3447,3778",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2825",
+    "course": "COMP 3410",
+    "section": "1",
+    "title": "Web Programming I",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "12:00PM-1:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Hannum, Andrew T.",
+    "seats": 29,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "12:00",
+        "end_24": "13:50",
+        "start_minutes": 720,
+        "end_minutes": 830
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "12:00",
+    "time_end_24": "13:50",
+    "time_start_minutes": 720,
+    "time_end_minutes": 830,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslisted_crn": "2825,3738",
+    "crosslist": "3738",
+    "lower_crosslist": true,
+    "total_seats": 37,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "conflicts": "2437,2979,3869",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "3085",
+    "course": "COMP 3703",
+    "section": "1",
+    "title": "Topics-Artificial Intelligence",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "7:00PM-8:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Petrehn, Sydney M.",
+    "seats": 10,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "19:00",
+        "end_24": "20:50",
+        "start_minutes": 1140,
+        "end_minutes": 1250
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "19:00",
+    "time_end_24": "20:50",
+    "time_start_minutes": 1140,
+    "time_end_minutes": 1250,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslisted_crn": "3084,3085",
+    "crosslist": "3084",
+    "lower_crosslist": true,
+    "total_seats": 30,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "conflicts": "1880,2435,2922",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "3725",
+    "course": "COMP 3705",
+    "section": "1",
+    "title": "Topics in Computer Science",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "5:00PM-6:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Tazi, Faiza",
+    "seats": 25,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "17:00",
+        "end_24": "18:50",
+        "start_minutes": 1020,
+        "end_minutes": 1130
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "17:00",
+    "time_end_24": "18:50",
+    "time_start_minutes": 1020,
+    "time_end_minutes": 1130,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslisted_crn": "3725,3917",
+    "crosslist": "3917",
+    "lower_crosslist": true,
+    "total_seats": 45,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "conflicts": "1880,2312,2712,2922,3108,3445,3446",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2979",
+    "course": "COMP 3705",
+    "section": "10",
+    "title": "Topics in Computer Science",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "12:00PM-1:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Oleson, Alannah",
+    "seats": 15,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "12:00",
+        "end_24": "13:50",
+        "start_minutes": 720,
+        "end_minutes": 830
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "12:00",
+    "time_end_24": "13:50",
+    "time_start_minutes": 720,
+    "time_end_minutes": 830,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslisted_crn": "2979,3869",
+    "crosslist": "3869",
+    "lower_crosslist": true,
+    "total_seats": 20,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "conflicts": "2437,2825,3738",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2922",
+    "course": "COMP 3820",
+    "section": "1",
+    "title": "Intro to Game Programming",
+    "course_type": "Lecture/Lab",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "6:00PM-7:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Dunagan, Ryan A.",
+    "seats": 20,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "18:00",
+        "end_24": "19:50",
+        "start_minutes": 1080,
+        "end_minutes": 1190
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "18:00",
+    "time_end_24": "19:50",
+    "time_start_minutes": 1080,
+    "time_end_minutes": 1190,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 20,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2922",
+    "conflicts": "1880,2312,2435,2712,3084,3085,3108,3445,3446,3725,3917",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2923",
+    "course": "COMP 3822",
+    "section": "1",
+    "title": "Game Programming II",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "6:00PM-7:50PM",
+    "days": "T,R",
+    "hours": "4",
+    "room": "",
+    "instructor": "Dunagan, Ryan A.",
+    "seats": 20,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "18:00",
+        "end_24": "19:50",
+        "start_minutes": 1080,
+        "end_minutes": 1190
+      },
+      "days": {
+        "list": [
+          "T",
+          "R"
+        ],
+        "canonical": "TR"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "18:00",
+    "time_end_24": "19:50",
+    "time_start_minutes": 1080,
+    "time_end_minutes": 1190,
+    "days_canonical": "TR",
+    "days_list": "T,R",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 20,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2923",
+    "conflicts": "2311,3443,3444,3447,3743,3778",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "1880",
+    "course": "COMP 3832",
+    "section": "1",
+    "title": "Game Capstone I",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "6:00PM-8:50PM",
+    "days": "W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Gansciu, Serban B.",
+    "seats": 10,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "18:00",
+        "end_24": "20:50",
+        "start_minutes": 1080,
+        "end_minutes": 1250
+      },
+      "days": {
+        "list": [
+          "W"
+        ],
+        "canonical": "W"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "18:00",
+    "time_end_24": "20:50",
+    "time_start_minutes": 1080,
+    "time_end_minutes": 1250,
+    "days_canonical": "W",
+    "days_list": "W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 10,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "1880",
+    "conflicts": "2312,2435,2712,2922,3084,3085,3108,3446,3725,3917",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "1650",
+    "course": "COMP 3904",
+    "section": "0",
+    "title": "Internship/Co-Op in Computing",
+    "course_type": "Internship/Externship/Coop Ed.",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "",
+    "days": "",
+    "hours": "0",
+    "room": "",
+    "instructor": "Sawle, Paul L.",
+    "seats": 0,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
+      },
+      "days": {
+        "list": [],
+        "canonical": ""
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": false,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 0,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "1650",
+    "conflicts": "",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2228",
+    "course": "COMP 3904",
+    "section": "0",
+    "title": "Internship/Co-Op in Computing",
+    "course_type": "",
+    "meeting_dates": "",
+    "time": "",
+    "days": "",
+    "hours": "0",
+    "room": "",
+    "instructor": "",
+    "seats": 0,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
+      },
+      "days": {
+        "list": [],
+        "canonical": ""
+      },
+      "dates": {
+        "start": "",
+        "end": ""
+      }
+    },
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "",
+    "date_end": "",
+    "gta_eligible": false,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 0,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2228",
+    "conflicts": "",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2727",
+    "course": "COMP 3904",
+    "section": "2",
+    "title": "Internship/Co-Op in Computing",
+    "course_type": "Internship/Externship/Coop Ed.",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "",
+    "days": "",
+    "hours": "0",
+    "room": "",
+    "instructor": "Connin, Sean L.",
+    "seats": 1,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
+      },
+      "days": {
+        "list": [],
+        "canonical": ""
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": false,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 1,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2727",
+    "conflicts": "",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2008",
+    "course": "COMP 3904",
+    "section": "6",
+    "title": "Internship/Co-Op in Computing",
+    "course_type": "Internship/Externship/Coop Ed.",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "",
+    "days": "",
+    "hours": "0",
+    "room": "",
+    "instructor": "",
+    "seats": 1,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
+      },
+      "days": {
+        "list": [],
+        "canonical": ""
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": false,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 1,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2008",
+    "conflicts": "",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2017",
+    "course": "COMP 3904",
+    "section": "11",
+    "title": "Internship/Co-Op in Computing",
+    "course_type": "Internship/Externship/Coop Ed.",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "",
+    "days": "",
+    "hours": "4",
+    "room": "",
+    "instructor": "",
+    "seats": 1,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
+      },
+      "days": {
+        "list": [],
+        "canonical": ""
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": false,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 1,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2017",
+    "conflicts": "",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2115",
+    "course": "COMP 3904",
+    "section": "12",
+    "title": "Internship/Co-Op in Computing",
+    "course_type": "Internship/Externship/Coop Ed.",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "6:00PM-10:00PM",
+    "days": "F",
+    "hours": "0",
+    "room": "",
+    "instructor": "Durso, Catherine S.",
+    "seats": 1,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "18:00",
+        "end_24": "22:00",
+        "start_minutes": 1080,
+        "end_minutes": 1320
+      },
+      "days": {
+        "list": [
+          "F"
+        ],
+        "canonical": "F"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "18:00",
+    "time_end_24": "22:00",
+    "time_start_minutes": 1080,
+    "time_end_minutes": 1320,
+    "days_canonical": "F",
+    "days_list": "F",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": false,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 1,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2115",
+    "conflicts": "",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2227",
+    "course": "COMP 3904",
+    "section": "20",
+    "title": "Internship/Co-Op in Computing",
+    "course_type": "Internship/Externship/Coop Ed.",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "",
+    "days": "",
+    "hours": "0",
+    "room": "",
+    "instructor": "",
+    "seats": 15,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
+      },
+      "days": {
+        "list": [],
+        "canonical": ""
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": false,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 15,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2227",
+    "conflicts": "",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2330",
+    "course": "COMP 3904",
+    "section": "23",
+    "title": "Internship/Co-Op in Computing",
+    "course_type": "Internship/Externship/Coop Ed.",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "",
+    "days": "",
+    "hours": "0",
+    "room": "",
+    "instructor": "Albow, Mohammed M.",
+    "seats": 15,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
+      },
+      "days": {
+        "list": [],
+        "canonical": ""
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": false,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 15,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2330",
+    "conflicts": "",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2338",
+    "course": "COMP 3904",
+    "section": "24",
+    "title": "Internship/Co-Op in Computing",
+    "course_type": "Internship/Externship/Coop Ed.",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "",
+    "days": "",
+    "hours": "0",
+    "room": "",
+    "instructor": "Lopez, Mario A.",
+    "seats": 15,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
+      },
+      "days": {
+        "list": [],
+        "canonical": ""
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": false,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 15,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2338",
+    "conflicts": "",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "3743",
+    "course": "COMP 4004",
+    "section": "1",
+    "title": "Foundations in Discrete/Algo",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "7:00PM-8:50PM",
+    "days": "T,R",
+    "hours": "4",
+    "room": "",
+    "instructor": "Stevens, Alexander L.",
+    "seats": 30,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "19:00",
+        "end_24": "20:50",
+        "start_minutes": 1140,
+        "end_minutes": 1250
+      },
+      "days": {
+        "list": [
+          "T",
+          "R"
+        ],
+        "canonical": "TR"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "19:00",
+    "time_end_24": "20:50",
+    "time_start_minutes": 1140,
+    "time_end_minutes": 1250,
+    "days_canonical": "TR",
+    "days_list": "T,R",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 30,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "3743",
+    "conflicts": "2311,2923,3443",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "3443",
+    "course": "COMP 4005",
+    "section": "1",
+    "title": "Foundation: Python Programming",
+    "course_type": "Online/Distance",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "7:00PM-8:50PM",
+    "days": "T",
+    "hours": "4",
+    "room": "",
+    "instructor": "Sinclair, Jordan",
+    "seats": 25,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "19:00",
+        "end_24": "20:50",
+        "start_minutes": 1140,
+        "end_minutes": 1250
+      },
+      "days": {
+        "list": [
+          "T"
+        ],
+        "canonical": "T"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "19:00",
+    "time_end_24": "20:50",
+    "time_start_minutes": 1140,
+    "time_end_minutes": 1250,
+    "days_canonical": "T",
+    "days_list": "T",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 25,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "3443",
+    "conflicts": "2311,2923,3743",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "3444",
+    "course": "COMP 4006",
+    "section": "1",
+    "title": "Python Software Development",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "5:00PM-6:50PM",
+    "days": "T,R",
+    "hours": "4",
+    "room": "",
+    "instructor": "Gao, Sky T.",
+    "seats": 30,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "17:00",
+        "end_24": "18:50",
+        "start_minutes": 1020,
+        "end_minutes": 1130
+      },
+      "days": {
+        "list": [
+          "T",
+          "R"
+        ],
+        "canonical": "TR"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "17:00",
+    "time_end_24": "18:50",
+    "time_start_minutes": 1020,
+    "time_end_minutes": 1130,
+    "days_canonical": "TR",
+    "days_list": "T,R",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 30,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "3444",
+    "conflicts": "2710,2923,3447,3778",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "3778",
+    "course": "COMP 4006",
+    "section": "2",
+    "title": "Python Software Development",
+    "course_type": "Online/Distance",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "5:00PM-6:50PM",
+    "days": "R",
+    "hours": "4",
+    "room": "",
+    "instructor": "Connin, Sean L.",
+    "seats": 25,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "17:00",
+        "end_24": "18:50",
+        "start_minutes": 1020,
+        "end_minutes": 1130
+      },
+      "days": {
+        "list": [
+          "R"
+        ],
+        "canonical": "R"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "17:00",
+    "time_end_24": "18:50",
+    "time_start_minutes": 1020,
+    "time_end_minutes": 1130,
+    "days_canonical": "R",
+    "days_list": "R",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 25,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "3778",
+    "conflicts": "2710,2923,3444",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "3445",
+    "course": "COMP 4009",
+    "section": "1",
+    "title": "Applied Math for DS and AI",
+    "course_type": "Online/Distance",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "5:00PM-6:50PM",
+    "days": "M",
+    "hours": "4",
+    "room": "",
+    "instructor": "Sawle, Paul L.",
+    "seats": 25,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "17:00",
+        "end_24": "18:50",
+        "start_minutes": 1020,
+        "end_minutes": 1130
+      },
+      "days": {
+        "list": [
+          "M"
+        ],
+        "canonical": "M"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "17:00",
+    "time_end_24": "18:50",
+    "time_start_minutes": 1020,
+    "time_end_minutes": 1130,
+    "days_canonical": "M",
+    "days_list": "M",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 25,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "3445",
+    "conflicts": "2312,2712,2922,3108,3446,3725,3917",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "3446",
+    "course": "COMP 4009",
+    "section": "2",
+    "title": "Applied Math for DS and AI",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "5:00PM-6:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Kossek, Wojciech K.",
+    "seats": 30,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "17:00",
+        "end_24": "18:50",
+        "start_minutes": 1020,
+        "end_minutes": 1130
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "17:00",
+    "time_end_24": "18:50",
+    "time_start_minutes": 1020,
+    "time_end_minutes": 1130,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 30,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "3446",
+    "conflicts": "1880,2312,2712,2922,3108,3445,3725,3917",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2712",
+    "course": "COMP 4334",
+    "section": "1",
+    "title": "Parallel & Distrib Comp DSAI",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "5:00PM-6:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Kraft, Aaron R.",
+    "seats": 17,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "17:00",
+        "end_24": "18:50",
+        "start_minutes": 1020,
+        "end_minutes": 1130
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "17:00",
+    "time_end_24": "18:50",
+    "time_start_minutes": 1020,
+    "time_end_minutes": 1130,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslisted_crn": "2712,3108",
+    "crosslist": "3108",
+    "lower_crosslist": false,
+    "total_seats": 29,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "conflicts": "1880,2312,2922,3445,3446,3725,3917",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "3737",
+    "course": "COMP 4352",
+    "section": "1",
+    "title": "Elements of Compiler Design",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "10:00AM-11:50AM",
+    "days": "T,R",
+    "hours": "4",
+    "room": "",
+    "instructor": "Hu, Andrew J.",
+    "seats": 6,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "10:00",
+        "end_24": "11:50",
+        "start_minutes": 600,
+        "end_minutes": 710
+      },
+      "days": {
+        "list": [
+          "T",
+          "R"
+        ],
+        "canonical": "TR"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "10:00",
+    "time_end_24": "11:50",
+    "time_start_minutes": 600,
+    "time_end_minutes": 710,
+    "days_canonical": "TR",
+    "days_list": "T,R",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslisted_crn": "3095,3737",
+    "crosslist": "3095",
+    "lower_crosslist": false,
+    "total_seats": 34,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "conflicts": "2571,2713,2976",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "3738",
+    "course": "COMP 4410",
+    "section": "1",
+    "title": "Web Programming I",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "12:00PM-1:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Hannum, Andrew T.",
+    "seats": 8,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "12:00",
+        "end_24": "13:50",
+        "start_minutes": 720,
+        "end_minutes": 830
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "12:00",
+    "time_end_24": "13:50",
+    "time_start_minutes": 720,
+    "time_end_minutes": 830,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslisted_crn": "2825,3738",
+    "crosslist": "2825",
+    "lower_crosslist": false,
+    "total_seats": 37,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "conflicts": "2437,2979,3869",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2311",
+    "course": "COMP 4441",
+    "section": "101",
+    "title": "Probability and Statistics 1",
+    "course_type": "Online/Distance",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "7:00PM-8:50PM",
+    "days": "T",
+    "hours": "4",
+    "room": "",
+    "instructor": "Kossek, Wojciech K.",
+    "seats": 25,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "19:00",
+        "end_24": "20:50",
+        "start_minutes": 1140,
+        "end_minutes": 1250
+      },
+      "days": {
+        "list": [
+          "T"
+        ],
+        "canonical": "T"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "19:00",
+    "time_end_24": "20:50",
+    "time_start_minutes": 1140,
+    "time_end_minutes": 1250,
+    "days_canonical": "T",
+    "days_list": "T",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 25,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2311",
+    "conflicts": "2923,3443,3743",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2435",
+    "course": "COMP 4442",
+    "section": "101",
+    "title": "Probability and Statistics 2",
+    "course_type": "Online/Distance",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "7:00PM-8:50PM",
+    "days": "W",
+    "hours": "4",
+    "room": "",
+    "instructor": "",
+    "seats": 25,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "19:00",
+        "end_24": "20:50",
+        "start_minutes": 1140,
+        "end_minutes": 1250
+      },
+      "days": {
+        "list": [
+          "W"
+        ],
+        "canonical": "W"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "19:00",
+    "time_end_24": "20:50",
+    "time_start_minutes": 1140,
+    "time_end_minutes": 1250,
+    "days_canonical": "W",
+    "days_list": "W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 25,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2435",
+    "conflicts": "1880,2922,3084,3085",
+    "gta_review": [
+      "instructor unknown"
+    ]
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "3447",
+    "course": "COMP 4450",
+    "section": "1",
+    "title": "Machine Learning Operations",
+    "course_type": "Online/Distance",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "5:00PM-6:50PM",
+    "days": "T",
+    "hours": "4",
+    "room": "",
+    "instructor": "Connin, Sean L.",
+    "seats": 25,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "17:00",
+        "end_24": "18:50",
+        "start_minutes": 1020,
+        "end_minutes": 1130
+      },
+      "days": {
+        "list": [
+          "T"
+        ],
+        "canonical": "T"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "17:00",
+    "time_end_24": "18:50",
+    "time_start_minutes": 1020,
+    "time_end_minutes": 1130,
+    "days_canonical": "T",
+    "days_list": "T",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 25,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "3447",
+    "conflicts": "2710,2923,3444",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2312",
+    "course": "COMP 4581",
+    "section": "101",
+    "title": "Algorithms for DS & AI",
+    "course_type": "Lecture/Lab",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "5:00PM-6:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Durso, Catherine S.",
+    "seats": 25,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "17:00",
+        "end_24": "18:50",
+        "start_minutes": 1020,
+        "end_minutes": 1130
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "17:00",
+    "time_end_24": "18:50",
+    "time_start_minutes": 1020,
+    "time_end_minutes": 1130,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 25,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2312",
+    "conflicts": "1880,2712,2922,3108,3445,3446,3725,3917",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "3084",
+    "course": "COMP 4703",
+    "section": "1",
+    "title": "Adv Topics-Artificial Intell",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "7:00PM-8:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Petrehn, Sydney M.",
+    "seats": 20,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "19:00",
+        "end_24": "20:50",
+        "start_minutes": 1140,
+        "end_minutes": 1250
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "19:00",
+    "time_end_24": "20:50",
+    "time_start_minutes": 1140,
+    "time_end_minutes": 1250,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslisted_crn": "3084,3085",
+    "crosslist": "3085",
+    "lower_crosslist": false,
+    "total_seats": 30,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "conflicts": "1880,2435,2922",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "3869",
+    "course": "COMP 4705",
+    "section": "1",
+    "title": "Advanced Topics-Programming",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "12:00PM-1:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Oleson, Alannah",
+    "seats": 5,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "12:00",
+        "end_24": "13:50",
+        "start_minutes": 720,
+        "end_minutes": 830
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "12:00",
+    "time_end_24": "13:50",
+    "time_start_minutes": 720,
+    "time_end_minutes": 830,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslisted_crn": "2979,3869",
+    "crosslist": "2979",
+    "lower_crosslist": false,
+    "total_seats": 20,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "conflicts": "2437,2825,3738",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "3917",
+    "course": "COMP 4705",
+    "section": "2",
+    "title": "Advanced Topics-Programming",
+    "course_type": "Lecture",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "5:00PM-6:50PM",
+    "days": "M,W",
+    "hours": "4",
+    "room": "",
+    "instructor": "Tazi, Faiza",
+    "seats": 20,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "17:00",
+        "end_24": "18:50",
+        "start_minutes": 1020,
+        "end_minutes": 1130
+      },
+      "days": {
+        "list": [
+          "M",
+          "W"
+        ],
+        "canonical": "MW"
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "17:00",
+    "time_end_24": "18:50",
+    "time_start_minutes": 1020,
+    "time_end_minutes": 1130,
+    "days_canonical": "MW",
+    "days_list": "M,W",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": true,
+    "crosslisted_crn": "3725,3917",
+    "crosslist": "3725",
+    "lower_crosslist": false,
+    "total_seats": 45,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "conflicts": "1880,2312,2712,2922,3108,3445,3446",
+    "gta_review": [
+      "confirm inferred crosslist"
+    ]
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2614",
+    "course": "COMP 4799",
+    "section": "0",
+    "title": "Cybersecurity Capstone",
+    "course_type": "",
+    "meeting_dates": "",
+    "time": "",
+    "days": "",
+    "hours": "1",
+    "room": "",
+    "instructor": "",
+    "seats": 0,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
+      },
+      "days": {
+        "list": [],
+        "canonical": ""
+      },
+      "dates": {
+        "start": "",
+        "end": ""
+      }
+    },
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "",
+    "date_end": "",
+    "gta_eligible": false,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 0,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2614",
+    "conflicts": "",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "1441",
+    "course": "COMP 4991",
+    "section": "0",
+    "title": "Independent Study",
+    "course_type": "",
+    "meeting_dates": "",
+    "time": "",
+    "days": "",
+    "hours": "1",
+    "room": "",
+    "instructor": "",
+    "seats": 0,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
+      },
+      "days": {
+        "list": [],
+        "canonical": ""
+      },
+      "dates": {
+        "start": "",
+        "end": ""
+      }
+    },
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "",
+    "date_end": "",
+    "gta_eligible": false,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 0,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "1441",
+    "conflicts": "",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2339",
+    "course": "COMP 4991",
+    "section": "0",
+    "title": "Independent Study",
+    "course_type": "",
+    "meeting_dates": "",
+    "time": "",
+    "days": "",
+    "hours": "1",
+    "room": "",
+    "instructor": "",
+    "seats": 0,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
+      },
+      "days": {
+        "list": [],
+        "canonical": ""
+      },
+      "dates": {
+        "start": "",
+        "end": ""
+      }
+    },
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "",
+    "date_end": "",
+    "gta_eligible": false,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 0,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2339",
+    "conflicts": "",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "1716",
+    "course": "COMP 4995",
+    "section": "0",
+    "title": "Independent Research",
+    "course_type": "Independent Study/Research",
+    "meeting_dates": "03-JAN-2028 to 17-MAR-2028",
+    "time": "",
+    "days": "",
+    "hours": "1",
+    "room": "",
+    "instructor": "",
+    "seats": 0,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
+      },
+      "days": {
+        "list": [],
+        "canonical": ""
+      },
+      "dates": {
+        "start": "2028-01-03",
+        "end": "2028-03-17"
+      }
+    },
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "2028-01-03",
+    "date_end": "2028-03-17",
+    "gta_eligible": false,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 0,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "1716",
+    "conflicts": "",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "1937",
+    "course": "COMP 4995",
+    "section": "0",
+    "title": "Independent Research",
+    "course_type": "",
+    "meeting_dates": "",
+    "time": "",
+    "days": "",
+    "hours": "4",
+    "room": "",
+    "instructor": "",
+    "seats": 1,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
+      },
+      "days": {
+        "list": [],
+        "canonical": ""
+      },
+      "dates": {
+        "start": "",
+        "end": ""
+      }
+    },
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "",
+    "date_end": "",
+    "gta_eligible": false,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 1,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "1937",
+    "conflicts": "",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2347",
+    "course": "COMP 4995",
+    "section": "0",
+    "title": "Independent Research",
+    "course_type": "",
+    "meeting_dates": "",
+    "time": "",
+    "days": "",
+    "hours": "4",
+    "room": "",
+    "instructor": "",
+    "seats": 1,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
+      },
+      "days": {
+        "list": [],
+        "canonical": ""
+      },
+      "dates": {
+        "start": "",
+        "end": ""
+      }
+    },
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "",
+    "date_end": "",
+    "gta_eligible": false,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 1,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2347",
+    "conflicts": "",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "1337",
+    "course": "COMP 5991",
+    "section": "0",
+    "title": "Independent Study",
+    "course_type": "",
+    "meeting_dates": "",
+    "time": "",
+    "days": "",
+    "hours": "1",
+    "room": "",
+    "instructor": "",
+    "seats": 0,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
+      },
+      "days": {
+        "list": [],
+        "canonical": ""
+      },
+      "dates": {
+        "start": "",
+        "end": ""
+      }
+    },
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "",
+    "date_end": "",
+    "gta_eligible": false,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 0,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "1337",
+    "conflicts": "",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "1349",
+    "course": "COMP 5995",
+    "section": "0",
+    "title": "Independent Research",
+    "course_type": "",
+    "meeting_dates": "",
+    "time": "",
+    "days": "",
+    "hours": "1",
+    "room": "",
+    "instructor": "",
+    "seats": 0,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
+      },
+      "days": {
+        "list": [],
+        "canonical": ""
+      },
+      "dates": {
+        "start": "",
+        "end": ""
+      }
+    },
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "",
+    "date_end": "",
+    "gta_eligible": false,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 0,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "1349",
+    "conflicts": "",
+    "gta_review": []
+  },
+  {
+    "term": "202810",
+    "college": "EN",
+    "subject_code": "COMP",
+    "subject_label": "Computer Science",
+    "crn": "2211",
+    "course": "COMP 5995",
+    "section": "0",
+    "title": "Independent Research",
+    "course_type": "",
+    "meeting_dates": "",
+    "time": "",
+    "days": "",
+    "hours": "1",
+    "room": "",
+    "instructor": "",
+    "seats": 0,
+    "enrolled": 0,
+    "exam_meeting_dates": "",
+    "exam_time": "",
+    "exam_days": "",
+    "exam_room": "",
+    "description": "",
+    "normalized": {
+      "time": {
+        "start_24": "",
+        "end_24": "",
+        "start_minutes": null,
+        "end_minutes": null
+      },
+      "days": {
+        "list": [],
+        "canonical": ""
+      },
+      "dates": {
+        "start": "",
+        "end": ""
+      }
+    },
+    "time_start_24": "",
+    "time_end_24": "",
+    "time_start_minutes": null,
+    "time_end_minutes": null,
+    "days_canonical": "",
+    "days_list": "",
+    "date_start": "",
+    "date_end": "",
+    "gta_eligible": false,
+    "crosslist": "",
+    "lower_crosslist": true,
+    "total_seats": 0,
+    "total_enrollment": 0,
+    "crosslisted_enrollment": 0,
+    "crosslisted_crn": "2211",
+    "conflicts": "",
+    "gta_review": []
+  }
+]
